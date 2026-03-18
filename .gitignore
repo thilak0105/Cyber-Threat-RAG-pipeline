@@ -1,0 +1,41 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+mini/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Data science and notebook checkpoints
+.ipynb_checkpoints/
+
+# Build/distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Local generated outputs (keep placeholders if needed)
+visualizations/*.png
+visualizations/*.jpg
+visualizations/*.jpeg

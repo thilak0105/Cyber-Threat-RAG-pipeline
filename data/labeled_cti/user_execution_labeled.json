@@ -1,0 +1,29 @@
+{
+  "text_id": "user_execution.txt",
+  "entities": [
+    {"id": "E1", "text": "User Execution", "type": "TTP"},
+    {"id": "E2", "text": "Phishing", "type": "TTP"},
+    {"id": "E3", "text": "malicious code", "type": "MALWARE"},
+    {"id": "E4", "text": "Phishing", "type": "TTP"},
+    {"id": "E5", "text": "tech support scams", "type": "TTP"},
+    {"id": "E6", "text": "vishing", "type": "TTP"},
+    {"id": "E7", "text": "spoofing", "type": "TTP"},
+    {"id": "E8", "text": "Remote Access Tools", "type": "TOOL"},
+    {"id": "E9", "text": "malware", "type": "MALWARE"},
+    {"id": "E10", "text": "User", "type": "TARGET"},
+    {"id": "E11", "text": "Adversary", "type": "THREAT_ACTOR"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E2", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E4", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E5", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E6", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E7", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E8", "relation": "DELIVERS", "target_id": "E9"},
+    {"source_id": "E9", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E11", "relation": "USES", "target_id": "E1"},
+    {"source_id": "E11", "relation": "ATTRIBUTED_TO", "target_id": "E5"}
+  ]
+}

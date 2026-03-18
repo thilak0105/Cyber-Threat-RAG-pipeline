@@ -1,0 +1,1131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d1" for="node" attr.name="type" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="TOOL::Command and Scripting Interpreter">
+  <data key="d0">Command and Scripting Interpreter</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::OS Credential Dumping">
+  <data key="d0">OS Credential Dumping</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TTP::Lateral Movement">
+  <data key="d0">Lateral Movement</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TARGET::victims">
+  <data key="d0">victims</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TOOL::Network Device CLI">
+  <data key="d0">Network Device CLI</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::Native API">
+  <data key="d0">Native API</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::Reflective Code Loading">
+  <data key="d0">Reflective Code Loading</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::Assembly.Load()">
+  <data key="d0">Assembly.Load()</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::PowerShell">
+  <data key="d0">PowerShell</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::Process Injection">
+  <data key="d0">Process Injection</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="MALWARE::malicious payloads">
+  <data key="d0">malicious payloads</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="VULNERABILITY::Vulnerability">
+  <data key="d0">Vulnerability</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="TOOL::access tokens">
+  <data key="d0">access tokens</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::token stealing">
+  <data key="d0">token stealing</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TTP::token impersonation">
+  <data key="d0">token impersonation</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TTP::Create Process with Token">
+  <data key="d0">Create Process with Token</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::runas command">
+  <data key="d0">runas command</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::Active Directory fields">
+  <data key="d0">Active Directory fields</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TARGET::Windows">
+  <data key="d0">Windows</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TARGET::SYSTEM level">
+  <data key="d0">SYSTEM level</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TARGET::administrator level">
+  <data key="d0">administrator level</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TTP::Resource Hijacking">
+  <data key="d0">Resource Hijacking</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TARGET::cloud environments">
+  <data key="d0">cloud environments</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TOOL::services">
+  <data key="d0">services</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::daemons">
+  <data key="d0">daemons</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::agents">
+  <data key="d0">agents</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::Launch Daemon">
+  <data key="d0">Launch Daemon</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::Launch Agent">
+  <data key="d0">Launch Agent</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TARGET::Linux">
+  <data key="d0">Linux</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TARGET::macOS">
+  <data key="d0">macOS</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TTP::Exfiltration Over C2 Channel">
+  <data key="d0">Exfiltration Over C2 Channel</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="MALWARE::Obfuscated Files or Information">
+  <data key="d0">Obfuscated Files or Information</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TOOL::certutil">
+  <data key="d0">certutil</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::User Execution">
+  <data key="d0">User Execution</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::Windows copy /b">
+  <data key="d0">Windows copy /b</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::type command">
+  <data key="d0">type command</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="MALWARE::password protected compressed/encrypted file">
+  <data key="d0">password protected compressed/encrypted file</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TOOL::operating systems">
+  <data key="d0">operating systems</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::Phishing">
+  <data key="d0">Phishing</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::Dropbox">
+  <data key="d0">Dropbox</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::OneDrive">
+  <data key="d0">OneDrive</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TARGET::ESXi">
+  <data key="d0">ESXi</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="VULNERABILITY::hash value">
+  <data key="d0">hash value</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="TTP::Phishing lures">
+  <data key="d0">Phishing lures</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="VULNERABILITY::file or directory permissions/attributes">
+  <data key="d0">file or directory permissions/attributes</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="MALWARE::malware">
+  <data key="d0">malware</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="MALWARE::ransomware">
+  <data key="d0">ransomware</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TOOL::artifacts">
+  <data key="d0">artifacts</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="THREAT_ACTOR::adversary">
+  <data key="d0">adversary</data>
+  <data key="d1">THREAT_ACTOR</data>
+</node>
+<node id="TOOL::Systeminfo">
+  <data key="d0">Systeminfo</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::System Information Discovery">
+  <data key="d0">System Information Discovery</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::Systemsetup configuration tool">
+  <data key="d0">Systemsetup configuration tool</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::esxcli utilities">
+  <data key="d0">esxcli utilities</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::APIs">
+  <data key="d0">APIs</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="VULNERABILITY::software vulnerability">
+  <data key="d0">software vulnerability</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="TTP::Exploitation for Privilege Escalation">
+  <data key="d0">Exploitation for Privilege Escalation</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="VULNERABILITY::SMB">
+  <data key="d0">SMB</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="VULNERABILITY::RDP">
+  <data key="d0">RDP</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="VULNERABILITY::MySQL">
+  <data key="d0">MySQL</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="VULNERABILITY::VMware vCenter">
+  <data key="d0">VMware vCenter</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="TARGET::Servers">
+  <data key="d0">Servers</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TARGET::virtual machines">
+  <data key="d0">virtual machines</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TTP::Exploit Public-Facing Application">
+  <data key="d0">Exploit Public-Facing Application</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::SSH">
+  <data key="d0">SSH</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::RDP">
+  <data key="d0">RDP</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::Escape to Host">
+  <data key="d0">Escape to Host</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="THREAT_ACTOR::Lazarus Group">
+  <data key="d0">Lazarus Group</data>
+  <data key="d1">THREAT_ACTOR</data>
+</node>
+<node id="MALWARE::WannaCry">
+  <data key="d0">WannaCry</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="MALWARE::Ryuk">
+  <data key="d0">Ryuk</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TOOL::WinRAR">
+  <data key="d0">WinRAR</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="VULNERABILITY::CVE-2017-0199">
+  <data key="d0">CVE-2017-0199</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="TTP::Spear phishing">
+  <data key="d0">Spear phishing</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::Bonjour application">
+  <data key="d0">Bonjour application</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::Bonjour mDNSResponder daemon">
+  <data key="d0">Bonjour mDNSResponder daemon</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::mDNS query">
+  <data key="d0">mDNS query</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TARGET::macOS hosts">
+  <data key="d0">macOS hosts</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="VULNERABILITY::vulnerable services">
+  <data key="d0">vulnerable services</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="VULNERABILITY::secret keys">
+  <data key="d0">secret keys</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="MALWARE::malware samples/configuration files">
+  <data key="d0">malware samples/configuration files</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="VULNERABILITY::software vulnerabilities">
+  <data key="d0">software vulnerabilities</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="TARGET::Web browsers">
+  <data key="d0">Web browsers</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TTP::Spearphishing Link">
+  <data key="d0">Spearphishing Link</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::VNC">
+  <data key="d0">VNC</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::Tor hidden service">
+  <data key="d0">Tor hidden service</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::ShadowLink">
+  <data key="d0">ShadowLink</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TARGET::Valid Accounts">
+  <data key="d0">Valid Accounts</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="MALWARE::arbitrary code">
+  <data key="d0">arbitrary code</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TOOL::removable media">
+  <data key="d0">removable media</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TARGET::PCs">
+  <data key="d0">PCs</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="THREAT_ACTOR::Valid Accounts">
+  <data key="d0">Valid Accounts</data>
+  <data key="d1">THREAT_ACTOR</data>
+</node>
+<node id="TOOL::Apple Remote Desktop">
+  <data key="d0">Apple Remote Desktop</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="VULNERABILITY::Transparency, Consent, and Control">
+  <data key="d0">Transparency, Consent, and Control</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="TTP::Remote Code Execution">
+  <data key="d0">Remote Code Execution</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TTP::Defacement">
+  <data key="d0">Defacement</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="THREAT_ACTOR::APT29">
+  <data key="d0">APT29</data>
+  <data key="d1">THREAT_ACTOR</data>
+</node>
+<node id="TOOL::Mimikatz">
+  <data key="d0">Mimikatz</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::SolarWinds supply chain attack">
+  <data key="d0">SolarWinds supply chain attack</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="MALWARE::insecurely stored credentials">
+  <data key="d0">insecurely stored credentials</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TOOL::shared modules">
+  <data key="d0">shared modules</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::dlfcn.h">
+  <data key="d0">dlfcn.h</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::dlopen">
+  <data key="d0">dlopen</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::LoadLibrary">
+  <data key="d0">LoadLibrary</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::JavaScript">
+  <data key="d0">JavaScript</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="MALWARE::Initial Access payloads">
+  <data key="d0">Initial Access payloads</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TOOL::container management socket">
+  <data key="d0">container management socket</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::docker.sock">
+  <data key="d0">docker.sock</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::Container Administration Command">
+  <data key="d0">Container Administration Command</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="VULNERABILITY::global symbolic links">
+  <data key="d0">global symbolic links</data>
+  <data key="d1">VULNERABILITY</data>
+</node>
+<node id="TARGET::virtual machine">
+  <data key="d0">virtual machine</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TARGET::hypervisor">
+  <data key="d0">hypervisor</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TOOL::bind parameter">
+  <data key="d0">bind parameter</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::cron">
+  <data key="d0">cron</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::unshare">
+  <data key="d0">unshare</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::keyctl">
+  <data key="d0">keyctl</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::privileged container">
+  <data key="d0">privileged container</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::social engineering">
+  <data key="d0">social engineering</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="MALWARE::malicious code">
+  <data key="d0">malicious code</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TARGET::computer">
+  <data key="d0">computer</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="MALWARE::credentials">
+  <data key="d0">credentials</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TTP::Initial Access">
+  <data key="d0">Initial Access</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TTP::Obfuscated Files or Information">
+  <data key="d0">Obfuscated Files or Information</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="MALWARE::encoded">
+  <data key="d0">encoded</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TOOL::password protected compressed/encrypted file">
+  <data key="d0">password protected compressed/encrypted file</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::environment variables">
+  <data key="d0">environment variables</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::aliases">
+  <data key="d0">aliases</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::characters">
+  <data key="d0">characters</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::platform/language specific semantics">
+  <data key="d0">platform/language specific semantics</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::brute force">
+  <data key="d0">brute force</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::OAuth">
+  <data key="d0">OAuth</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::OAuth 2.0">
+  <data key="d0">OAuth 2.0</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="MALWARE::Application refresh tokens">
+  <data key="d0">Application refresh tokens</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="MALWARE::OAuth access token">
+  <data key="d0">OAuth access token</data>
+  <data key="d1">MALWARE</data>
+</node>
+<node id="TOOL::Microsoft Identity Platform">
+  <data key="d0">Microsoft Identity Platform</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::System Network Configuration Discovery">
+  <data key="d0">System Network Configuration Discovery</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::task scheduling">
+  <data key="d0">task scheduling</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TARGET::Windows environments">
+  <data key="d0">Windows environments</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TTP::task scheduling">
+  <data key="d0">task scheduling</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TTP::System Binary Proxy Execution">
+  <data key="d0">System Binary Proxy Execution</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::Microsoft-signed files">
+  <data key="d0">Microsoft-signed files</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::split">
+  <data key="d0">split</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TARGET::Windows systems">
+  <data key="d0">Windows systems</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TTP::tech support scams">
+  <data key="d0">tech support scams</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TTP::vishing">
+  <data key="d0">vishing</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TTP::account manipulation">
+  <data key="d0">account manipulation</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TOOL::WMI">
+  <data key="d0">WMI</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::Inhibit System Recovery">
+  <data key="d0">Inhibit System Recovery</data>
+  <data key="d1">TTP</data>
+</node>
+<node id="TARGET::Remote Services">
+  <data key="d0">Remote Services</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TARGET::Distributed Component Object Model">
+  <data key="d0">Distributed Component Object Model</data>
+  <data key="d1">TARGET</data>
+</node>
+<node id="TOOL::Alternate Authentication Material">
+  <data key="d0">Alternate Authentication Material</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TOOL::Microsoft Active Directory (AD)">
+  <data key="d0">Microsoft Active Directory (AD)</data>
+  <data key="d1">TOOL</data>
+</node>
+<node id="TTP::domain or tenant policy modification">
+  <data key="d0">domain or tenant policy modification</data>
+  <data key="d1">TTP</data>
+</node>
+<edge source="TOOL::Command and Scripting Interpreter" target="TOOL::environment variables" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::Command and Scripting Interpreter" target="TOOL::aliases" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::Command and Scripting Interpreter" target="TOOL::characters" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::Command and Scripting Interpreter" target="TOOL::platform/language specific semantics" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::OS Credential Dumping" target="TTP::Lateral Movement" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::Lateral Movement" target="TTP::Remote Code Execution" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TARGET::victims" target="TARGET::computer" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::Network Device CLI" target="TTP::System Information Discovery" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::Native API" target="TOOL::dlfcn.h" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::Reflective Code Loading" target="TOOL::Assembly.Load()" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::Reflective Code Loading" target="VULNERABILITY::Vulnerability" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="TOOL::Assembly.Load()" target="MALWARE::malicious payloads" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::PowerShell" target="TOOL::Assembly.Load()" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::PowerShell" target="VULNERABILITY::hash value" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::PowerShell" target="TTP::Inhibit System Recovery" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::PowerShell" target="TARGET::Valid Accounts" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::Process Injection" target="MALWARE::arbitrary code" id="0">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::access tokens" target="TARGET::Windows" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="TOOL::access tokens" target="TTP::token impersonation" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::access tokens" target="TTP::Create Process with Token" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::access tokens" target="TOOL::runas command" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::access tokens" target="TOOL::Active Directory fields" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::token stealing" target="TTP::token impersonation" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::token stealing" target="TTP::Create Process with Token" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::token impersonation" target="TARGET::SYSTEM level" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::Create Process with Token" target="TARGET::SYSTEM level" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::runas command" target="TARGET::administrator level" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::Active Directory fields" target="TARGET::administrator level" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::services" target="MALWARE::malicious payloads" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::services" target="TARGET::Windows" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::services" target="TARGET::Linux" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::daemons" target="MALWARE::malicious payloads" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::daemons" target="TARGET::Windows" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::daemons" target="TARGET::Linux" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::agents" target="MALWARE::malicious payloads" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::agents" target="TARGET::Windows" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::agents" target="TARGET::Linux" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::Launch Daemon" target="MALWARE::malicious payloads" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::Launch Daemon" target="TARGET::macOS" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::Launch Agent" target="MALWARE::malicious payloads" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::Launch Agent" target="TARGET::macOS" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TARGET::macOS" target="VULNERABILITY::Transparency, Consent, and Control" id="VULNERABLE_TO">
+  <data key="d2">VULNERABLE_TO</data>
+</edge>
+<edge source="TTP::Exfiltration Over C2 Channel" target="MALWARE::encoded" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="MALWARE::Obfuscated Files or Information" target="TOOL::certutil" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="MALWARE::Obfuscated Files or Information" target="TOOL::Windows copy /b" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="MALWARE::Obfuscated Files or Information" target="TOOL::type command" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="MALWARE::Obfuscated Files or Information" target="MALWARE::password protected compressed/encrypted file" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::certutil" target="MALWARE::Obfuscated Files or Information" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::certutil" target="VULNERABILITY::hash value" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::User Execution" target="MALWARE::malware" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::User Execution" target="TTP::Phishing" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::Windows copy /b" target="MALWARE::Obfuscated Files or Information" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::type command" target="MALWARE::Obfuscated Files or Information" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="MALWARE::password protected compressed/encrypted file" target="MALWARE::Obfuscated Files or Information" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Phishing" target="MALWARE::malicious code" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::Phishing" target="TTP::social engineering" id="0">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::Phishing" target="TARGET::victims" id="0">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::Dropbox" target="VULNERABILITY::hash value" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::OneDrive" target="VULNERABILITY::hash value" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Phishing lures" target="TOOL::Dropbox" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::Phishing lures" target="TOOL::OneDrive" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="MALWARE::malware" target="MALWARE::ransomware" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="MALWARE::malware" target="MALWARE::malicious code" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="MALWARE::ransomware" target="TARGET::virtual machines" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="MALWARE::ransomware" target="TARGET::cloud environments" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="MALWARE::ransomware" target="VULNERABILITY::Vulnerability" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="THREAT_ACTOR::adversary" target="TOOL::Systeminfo" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::adversary" target="TOOL::Systemsetup configuration tool" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::adversary" target="TOOL::Network Device CLI" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::adversary" target="TOOL::esxcli utilities" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::adversary" target="TOOL::APIs" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::adversary" target="TTP::User Execution" id="0">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::adversary" target="TTP::tech support scams" id="0">
+  <data key="d2">ATTRIBUTED_TO</data>
+</edge>
+<edge source="TOOL::Systeminfo" target="TTP::System Information Discovery" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::Systemsetup configuration tool" target="TTP::System Information Discovery" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::esxcli utilities" target="TTP::System Information Discovery" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::APIs" target="TTP::System Information Discovery" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="VULNERABILITY::software vulnerability" target="VULNERABILITY::SMB" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="VULNERABILITY::software vulnerability" target="VULNERABILITY::RDP" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="VULNERABILITY::software vulnerability" target="VULNERABILITY::MySQL" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="VULNERABILITY::software vulnerability" target="VULNERABILITY::VMware vCenter" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="TTP::Exploitation for Privilege Escalation" target="VULNERABILITY::global symbolic links" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::Exploitation for Privilege Escalation" target="TARGET::ESXi" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::Exploitation for Privilege Escalation" target="TARGET::virtual machine" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::Exploitation for Privilege Escalation" target="TARGET::hypervisor" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::Exploitation for Privilege Escalation" target="TTP::Lateral Movement" id="0">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="VULNERABILITY::SMB" target="TARGET::Servers" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="VULNERABILITY::VMware vCenter" target="TARGET::virtual machines" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="TTP::Exploit Public-Facing Application" target="TTP::Escape to Host" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="THREAT_ACTOR::Lazarus Group" target="MALWARE::WannaCry" id="ATTRIBUTED_TO">
+  <data key="d2">ATTRIBUTED_TO</data>
+</edge>
+<edge source="THREAT_ACTOR::Lazarus Group" target="MALWARE::Ryuk" id="ATTRIBUTED_TO">
+  <data key="d2">ATTRIBUTED_TO</data>
+</edge>
+<edge source="THREAT_ACTOR::Lazarus Group" target="TOOL::WinRAR" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::Lazarus Group" target="TTP::Spear phishing" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="MALWARE::WannaCry" target="VULNERABILITY::CVE-2017-0199" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="MALWARE::Ryuk" target="VULNERABILITY::CVE-2017-0199" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="TOOL::WinRAR" target="MALWARE::WannaCry" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::WinRAR" target="MALWARE::Ryuk" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::Bonjour application" target="TARGET::macOS hosts" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::Bonjour application" target="VULNERABILITY::vulnerable services" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::Bonjour mDNSResponder daemon" target="TARGET::macOS hosts" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::Bonjour mDNSResponder daemon" target="VULNERABILITY::vulnerable services" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::mDNS query" target="TARGET::macOS hosts" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::mDNS query" target="VULNERABILITY::vulnerable services" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="MALWARE::malware samples/configuration files" target="VULNERABILITY::secret keys" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::Spearphishing Link" target="TARGET::Web browsers" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::Spearphishing Link" target="MALWARE::OAuth access token" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::ShadowLink" target="TOOL::Tor hidden service" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::ShadowLink" target="TOOL::Tor hidden service" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::ShadowLink" target="TOOL::RDP" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::ShadowLink" target="TOOL::RDP" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::removable media" target="TARGET::PCs" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="THREAT_ACTOR::Valid Accounts" target="TOOL::SSH" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::Valid Accounts" target="TOOL::VNC" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::Valid Accounts" target="TARGET::macOS" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="THREAT_ACTOR::Valid Accounts" target="TARGET::Servers" id="0">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::Apple Remote Desktop" target="TOOL::VNC" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::Apple Remote Desktop" target="TOOL::VNC" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::Apple Remote Desktop" target="TOOL::SSH" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::Apple Remote Desktop" target="TOOL::SSH" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="VULNERABILITY::Transparency, Consent, and Control" target="TARGET::macOS" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="TTP::Remote Code Execution" target="VULNERABILITY::Transparency, Consent, and Control" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::APT29" target="TOOL::Mimikatz" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="THREAT_ACTOR::APT29" target="TTP::SolarWinds supply chain attack" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="TOOL::shared modules" target="TOOL::Native API" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::dlfcn.h" target="TOOL::dlopen" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::LoadLibrary" target="TARGET::Linux" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::LoadLibrary" target="TARGET::macOS" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::LoadLibrary" target="TARGET::Windows" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::JavaScript" target="MALWARE::encoded" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Container Administration Command" target="TARGET::ESXi" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::Container Administration Command" target="TARGET::virtual machine" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="VULNERABILITY::global symbolic links" target="TARGET::ESXi" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="VULNERABILITY::global symbolic links" target="TARGET::virtual machine" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="VULNERABILITY::global symbolic links" target="TARGET::hypervisor" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="TOOL::bind parameter" target="TOOL::container management socket" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::bind parameter" target="TOOL::docker.sock" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::cron" target="TOOL::container management socket" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::cron" target="TOOL::docker.sock" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::unshare" target="TOOL::container management socket" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::unshare" target="TOOL::docker.sock" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::keyctl" target="TOOL::container management socket" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::keyctl" target="TOOL::docker.sock" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::privileged container" target="TOOL::container management socket" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::privileged container" target="TOOL::docker.sock" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="MALWARE::malicious code" target="TARGET::computer" id="EXPLOITS">
+  <data key="d2">EXPLOITS</data>
+</edge>
+<edge source="MALWARE::credentials" target="TTP::Initial Access" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="MALWARE::encoded" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="TOOL::password protected compressed/encrypted file" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="TOOL::JavaScript" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="TOOL::Command and Scripting Interpreter" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="TOOL::environment variables" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="TOOL::aliases" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="TOOL::characters" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="TOOL::platform/language specific semantics" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="TTP::Initial Access" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::Obfuscated Files or Information" target="TTP::User Execution" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::password protected compressed/encrypted file" target="MALWARE::encoded" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TTP::brute force" target="TARGET::Valid Accounts" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::OAuth" target="MALWARE::OAuth access token" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::OAuth 2.0" target="MALWARE::OAuth access token" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="MALWARE::Application refresh tokens" target="MALWARE::OAuth access token" id="DELIVERS">
+  <data key="d2">DELIVERS</data>
+</edge>
+<edge source="TOOL::Microsoft Identity Platform" target="TOOL::OAuth" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::Microsoft Identity Platform" target="TOOL::OAuth 2.0" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::task scheduling" target="MALWARE::malicious code" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::task scheduling" target="TARGET::Windows environments" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::System Binary Proxy Execution" target="TOOL::Microsoft-signed files" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::System Binary Proxy Execution" target="TOOL::split" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TOOL::Microsoft-signed files" target="TARGET::Windows systems" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TARGET::Windows systems" target="TARGET::Remote Services" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::tech support scams" target="TTP::vishing" id="USES">
+  <data key="d2">USES</data>
+</edge>
+<edge source="TTP::account manipulation" target="TARGET::Valid Accounts" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TOOL::WMI" target="TARGET::Windows systems" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TARGET::Remote Services" target="TARGET::Distributed Component Object Model" id="TARGETS">
+  <data key="d2">TARGETS</data>
+</edge>
+<edge source="TTP::domain or tenant policy modification" target="TOOL::Microsoft Active Directory (AD)" id="USES">
+  <data key="d2">USES</data>
+</edge>
+</graph></graphml>

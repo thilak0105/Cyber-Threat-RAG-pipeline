@@ -1,0 +1,30 @@
+{
+  "text_id": "system_network_configuration_discovery.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "Arp", "type": "TOOL"},
+    {"id": "E3", "text": "ipconfig/ifconfig", "type": "TOOL"},
+    {"id": "E4", "text": "nbtstat", "type": "TOOL"},
+    {"id": "E5", "text": "route", "type": "TOOL"},
+    {"id": "E6", "text": "Network Device CLI", "type": "TOOL"},
+    {"id": "E7", "text": "esxcli", "type": "TOOL"},
+    {"id": "E8", "text": "System Network Configuration Discovery", "type": "TTP"},
+    {"id": "E9", "text": "IP addresses", "type": "VULNERABILITY"},
+    {"id": "E10", "text": "MAC addresses", "type": "VULNERABILITY"},
+    {"id": "E11", "text": "static/dynamic routes", "type": "VULNERABILITY"},
+    {"id": "E12", "text": "ESXi", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E12"},
+    {"source_id": "E7", "relation": "DELIVERS", "target_id": "E8"},
+    {"source_id": "E8", "relation": "EXPLOITS", "target_id": "E9"},
+    {"source_id": "E8", "relation": "EXPLOITS", "target_id": "E10"},
+    {"source_id": "E8", "relation": "EXPLOITS", "target_id": "E11"}
+  ]
+}

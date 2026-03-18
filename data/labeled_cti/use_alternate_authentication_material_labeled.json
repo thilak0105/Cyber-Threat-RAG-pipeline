@@ -1,0 +1,67 @@
+{
+  "text_id": "use_alternate_authentication_material.txt",
+  "entities": [
+    {
+      "id": "E1",
+      "text": "Alternate Authentication Material",
+      "type": "TOOL"
+    },
+    {
+      "id": "E2",
+      "text": "Credential Access",
+      "type": "TTP"
+    },
+    {
+      "id": "E3",
+      "text": "password hashes",
+      "type": "MALWARE"
+    },
+    {
+      "id": "E4",
+      "text": "Kerberos tickets",
+      "type": "MALWARE"
+    },
+    {
+      "id": "E5",
+      "text": "application access tokens",
+      "type": "MALWARE"
+    },
+    {
+      "id": "E6",
+      "text": "Adversaries",
+      "type": "THREAT_ACTOR"
+    },
+    {
+      "id": "E7",
+      "text": "system access controls",
+      "type": "VULNERABILITY"
+    }
+  ],
+  "relations": [
+    {
+      "source_id": "E6",
+      "relation": "USES",
+      "target_id": "E1"
+    },
+    {
+      "source_id": "E1",
+      "relation": "DELIVERS",
+      "target_id": "E3"
+    },
+    {
+      "source_id": "E1",
+      "relation": "DELIVERS",
+      "target_id": "E4"
+    },
+    {
+      "source_id": "E1",
+      "relation": "DELIVERS",
+      "target_id": "E5"
+    },
+    {
+      "source_id": "E2",
+      "relation": "TARGETS",
+      "target_id": "E7"
+    }
+  ]
+}

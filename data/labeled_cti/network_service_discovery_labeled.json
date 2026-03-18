@@ -1,0 +1,33 @@
+{
+  "text_id": "network_service_discovery.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "port scans", "type": "TTP"},
+    {"id": "E3", "text": "vulnerability scans", "type": "TTP"},
+    {"id": "E4", "text": "wordlist scans", "type": "TTP"},
+    {"id": "E5", "text": "Bonjour application", "type": "TOOL"},
+    {"id": "E6", "text": "Bonjour mDNSResponder daemon", "type": "TOOL"},
+    {"id": "E7", "text": "mDNS query", "type": "TOOL"},
+    {"id": "E8", "text": "macOS hosts", "type": "TARGET"},
+    {"id": "E9", "text": "cloud hosts", "type": "TARGET"},
+    {"id": "E10", "text": "non-cloud systems", "type": "TARGET"},
+    {"id": "E11", "text": "vulnerable services", "type": "VULNERABILITY"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E8"},
+    {"source_id": "E3", "relation": "TARGETS", "target_id": "E9"},
+    {"source_id": "E4", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E5", "relation": "TARGETS", "target_id": "E8"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E8"},
+    {"source_id": "E7", "relation": "TARGETS", "target_id": "E8"},
+    {"source_id": "E5", "relation": "DELIVERS", "target_id": "E11"},
+    {"source_id": "E6", "relation": "DELIVERS", "target_id": "E11"},
+    {"source_id": "E7", "relation": "DELIVERS", "target_id": "E11"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "text_id": "web_service.txt",
+  "entities": [
+    {"id": "E1", "text": "Web service", "type": "TARGET"},
+    {"id": "E2", "text": "SSL/TLS encryption", "type": "TOOL"},
+    {"id": "E3", "text": "Google", "type": "TARGET"},
+    {"id": "E4", "text": "Microsoft", "type": "TARGET"},
+    {"id": "E5", "text": "Twitter", "type": "TARGET"},
+    {"id": "E6", "text": "Adversaries", "type": "THREAT_ACTOR"}
+  ],
+  "relations": [
+    {"source_id": "E6", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E1"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E3"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E4"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E5"}
+  ]
+}

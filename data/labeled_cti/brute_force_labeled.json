@@ -1,0 +1,22 @@
+{
+  "text_id": "brute_force.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "brute force", "type": "TTP"},
+    {"id": "E3", "text": "password hashes", "type": "VULNERABILITY"},
+    {"id": "E4", "text": "Valid Accounts", "type": "TARGET"},
+    {"id": "E5", "text": "OS Credential Dumping", "type": "TTP"},
+    {"id": "E6", "text": "Account Discovery", "type": "TTP"},
+    {"id": "E7", "text": "Password Policy Discovery", "type": "TTP"},
+    {"id": "E8", "text": "External Remote Services", "type": "TTP"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E4"},
+    {"source_id": "E2", "relation": "EXPLOITS", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E8"}
+  ]
+}

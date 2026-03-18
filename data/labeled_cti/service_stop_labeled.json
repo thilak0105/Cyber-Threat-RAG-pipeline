@@ -1,0 +1,24 @@
+{
+  "text_id": "service_stop.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "MSExchangeIS", "type": "TARGET"},
+    {"id": "E3", "text": "DisableAPIServiceAccess API", "type": "TOOL"},
+    {"id": "E4", "text": "Data Destruction", "type": "TTP"},
+    {"id": "E5", "text": "Data Encrypted for Impact", "type": "TTP"},
+    {"id": "E6", "text": "ESXi", "type": "TARGET"},
+    {"id": "E7", "text": "Exchange", "type": "TARGET"},
+    {"id": "E8", "text": "SQL Server", "type": "TARGET"},
+    {"id": "E9", "text": "AWS", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E2"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E6"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E7"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E8"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E9"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"}
+  ]
+}

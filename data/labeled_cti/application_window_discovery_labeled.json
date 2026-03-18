@@ -1,0 +1,16 @@
+{
+  "text_id": "application_window_discovery.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "open application windows", "type": "TARGET"},
+    {"id": "E3", "text": "Command and Scripting Interpreter", "type": "TOOL"},
+    {"id": "E4", "text": "Native API functions", "type": "TOOL"},
+    {"id": "E5", "text": "Security Software Discovery", "type": "TTP"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E2"},
+    {"source_id": "E5", "relation": "USES", "target_id": "E4"}
+  ]
+}

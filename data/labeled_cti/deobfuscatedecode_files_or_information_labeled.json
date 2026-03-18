@@ -1,0 +1,25 @@
+{
+  "text_id": "deobfuscatedecode_files_or_information.txt",
+  "entities": [
+    {"id": "E1", "text": "Obfuscated Files or Information", "type": "MALWARE"},
+    {"id": "E2", "text": "certutil", "type": "TOOL"},
+    {"id": "E3", "text": "User Execution", "type": "TTP"},
+    {"id": "E4", "text": "Windows copy /b", "type": "TOOL"},
+    {"id": "E5", "text": "type command", "type": "TOOL"},
+    {"id": "E6", "text": "certificates", "type": "VULNERABILITY"},
+    {"id": "E7", "text": "password protected compressed/encrypted file", "type": "MALWARE"},
+    {"id": "E8", "text": "Adversaries", "type": "THREAT_ACTOR"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E1"},
+    {"source_id": "E4", "relation": "DELIVERS", "target_id": "E1"},
+    {"source_id": "E5", "relation": "DELIVERS", "target_id": "E1"},
+    {"source_id": "E7", "relation": "DELIVERS", "target_id": "E1"},
+    {"source_id": "E8", "relation": "ATTRIBUTED_TO", "target_id": "E1"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E6"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E7"}
+  ]
+}

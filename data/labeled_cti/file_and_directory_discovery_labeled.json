@@ -1,0 +1,26 @@
+{
+  "text_id": "file_and_directory_discovery.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "File and Directory Discovery", "type": "TTP"},
+    {"id": "E3", "text": "dir", "type": "TOOL"},
+    {"id": "E4", "text": "tree", "type": "TOOL"},
+    {"id": "E5", "text": "ls", "type": "TOOL"},
+    {"id": "E6", "text": "find", "type": "TOOL"},
+    {"id": "E7", "text": "locate", "type": "TOOL"},
+    {"id": "E8", "text": "Network Device CLI", "type": "TOOL"},
+    {"id": "E9", "text": "files and directories", "type": "TARGET"},
+    {"id": "E10", "text": "Native API", "type": "TOOL"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E10"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E9"}
+  ]
+}

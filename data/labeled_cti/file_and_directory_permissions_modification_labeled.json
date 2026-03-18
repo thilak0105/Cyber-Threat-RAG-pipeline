@@ -1,0 +1,34 @@
+{
+  "text_id": "file_and_directory_permissions_modification.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "file or directory permissions/attributes", "type": "VULNERABILITY"},
+    {"id": "E3", "text": "Access Control Lists (ACLs)", "type": "TOOL"},
+    {"id": "E4", "text": "file or directory owner", "type": "TOOL"},
+    {"id": "E5", "text": "elevated permissions", "type": "TOOL"},
+    {"id": "E6", "text": "malware", "type": "MALWARE"},
+    {"id": "E7", "text": "ransomware", "type": "MALWARE"},
+    {"id": "E8", "text": "symbolic links", "type": "TOOL"},
+    {"id": "E9", "text": "Persistence via Accessibility Features", "type": "TTP"},
+    {"id": "E10", "text": "Boot or Logon Initialization Scripts", "type": "TTP"},
+    {"id": "E11", "text": "Unix Shell Configuration Modification", "type": "TTP"},
+    {"id": "E12", "text": "Hijack Execution Flow", "type": "TTP"},
+    {"id": "E13", "text": "local shortcuts with remote paths", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "DELIVERS", "target_id": "E6"},
+    {"source_id": "E1", "relation": "DELIVERS", "target_id": "E7"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E6", "relation": "DELIVERS", "target_id": "E7"},
+    {"source_id": "E1", "relation": "EXPLOITS", "target_id": "E2"},
+    {"source_id": "E9", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E10", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E11", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E12", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E13"}
+  ]
+}

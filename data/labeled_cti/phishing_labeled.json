@@ -1,0 +1,38 @@
+{
+  "text_id": "phishing.txt",
+  "entities": [
+    {"id": "E1", "text": "phishing", "type": "TTP"},
+    {"id": "E2", "text": "malware", "type": "MALWARE"},
+    {"id": "E3", "text": "social engineering", "type": "TTP"},
+    {"id": "E4", "text": "spearphishing", "type": "TTP"},
+    {"id": "E5", "text": "mass malware spam campaigns", "type": "TTP"},
+    {"id": "E6", "text": "malicious attachments", "type": "TOOL"},
+    {"id": "E7", "text": "malicious code", "type": "MALWARE"},
+    {"id": "E8", "text": "Email Hiding Rules", "type": "TOOL"},
+    {"id": "E9", "text": "Email Spoofing", "type": "TTP"},
+    {"id": "E10", "text": "User Execution", "type": "TTP"},
+    {"id": "E11", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E12", "text": "victims", "type": "TARGET"},
+    {"id": "E13", "text": "social media platforms", "type": "TARGET"},
+    {"id": "E14", "text": "automated security tools", "type": "TARGET"},
+    {"id": "E15", "text": "email threads", "type": "TARGET"},
+    {"id": "E16", "text": "computer", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E12"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E7"},
+    {"source_id": "E4", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E5", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E6", "relation": "DELIVERS", "target_id": "E7"},
+    {"source_id": "E7", "relation": "EXPLOITS", "target_id": "E16"},
+    {"source_id": "E8", "relation": "USES", "target_id": "E1"},
+    {"source_id": "E9", "relation": "USES", "target_id": "E1"},
+    {"source_id": "E10", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E11", "relation": "ATTRIBUTED_TO", "target_id": "E1"},
+    {"source_id": "E12", "relation": "TARGETS", "target_id": "E16"},
+    {"source_id": "E13", "relation": "TARGETS", "target_id": "E16"},
+    {"source_id": "E14", "relation": "TARGETS", "target_id": "E16"},
+    {"source_id": "E15", "relation": "TARGETS", "target_id": "E16"}
+  ]
+}

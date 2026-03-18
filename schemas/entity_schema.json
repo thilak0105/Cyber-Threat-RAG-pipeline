@@ -1,0 +1,28 @@
+{
+  "entities": [
+    {
+      "type": "THREAT_ACTOR",
+      "description": "Individual or group responsible for cyber attacks"
+    },
+    {
+      "type": "MALWARE",
+      "description": "Malicious software such as trojans, ransomware, worms"
+    },
+    {
+      "type": "TOOL",
+      "description": "Software or scripts used to perform attacks"
+    },
+    {
+      "type": "VULNERABILITY",
+      "description": "Security weakness, often referenced by CVE"
+    },
+    {
+      "type": "TTP",
+      "description": "Attack techniques or behaviors (MITRE ATT&CK)"
+    },
+    {
+      "type": "TARGET",
+      "description": "Victim system, organization, or asset"
+    }
+  ]
+}

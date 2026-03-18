@@ -1,0 +1,8 @@
+{
+  "questions": 10,
+  "avg_faithfulness": 4.0,
+  "avg_answer_relevance": 1.7493,
+  "avg_entity_recall": 0.75,
+  "avg_latency_seconds": 0.5755,
+  "graph_retrieval_ratio": 0.7
+}

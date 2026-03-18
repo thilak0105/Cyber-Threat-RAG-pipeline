@@ -1,0 +1,16 @@
+{
+  "text_id": "automated_exfiltration.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "automated processing", "type": "TOOL"},
+    {"id": "E3", "text": "sensitive documents", "type": "TARGET"},
+    {"id": "E4", "text": "Exfiltration Over C2 Channel", "type": "TTP"},
+    {"id": "E5", "text": "Exfiltration Over Alternative Protocol", "type": "TTP"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "text_id": "serverless_execution.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "crypto-mining malware", "type": "MALWARE"},
+    {"id": "E3", "text": "Resource Hijacking", "type": "TTP"},
+    {"id": "E4", "text": "IAM:PassRole", "type": "VULNERABILITY"},
+    {"id": "E5", "text": "iam.serviceAccounts.actAs", "type": "VULNERABILITY"},
+    {"id": "E6", "text": "Power Automate", "type": "TOOL"},
+    {"id": "E7", "text": "Apps Script", "type": "TOOL"},
+    {"id": "E8", "text": "Event Triggered Execution", "type": "TTP"},
+    {"id": "E9", "text": "Lambda function", "type": "TOOL"},
+    {"id": "E10", "text": "CloudWatch events rule", "type": "TOOL"},
+    {"id": "E11", "text": "Microsoft 365", "type": "TARGET"},
+    {"id": "E12", "text": "Google Workspace", "type": "TARGET"},
+    {"id": "E13", "text": "SharePoint", "type": "TARGET"},
+    {"id": "E14", "text": "cloud environments", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E9"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E10"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E14"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E12"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E13"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E4", "relation": "EXPLOITS", "target_id": "E14"},
+    {"source_id": "E5", "relation": "EXPLOITS", "target_id": "E14"},
+    {"source_id": "E6", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E7", "relation": "DELIVERS", "target_id": "E3"}
+  ]
+}

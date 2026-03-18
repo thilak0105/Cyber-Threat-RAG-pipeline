@@ -1,0 +1,37 @@
+{
+  "text_id": "steal_application_access_token.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "OAuth", "type": "TOOL"},
+    {"id": "E3", "text": "OAuth 2.0", "type": "TOOL"},
+    {"id": "E4", "text": "Application Access Token", "type": "MALWARE"},
+    {"id": "E5", "text": "Azure Instance Metadata Service (IMDS)", "type": "TOOL"},
+    {"id": "E6", "text": "Kubernetes API server", "type": "TARGET"},
+    {"id": "E7", "text": "OAuth authorization", "type": "TTP"},
+    {"id": "E8", "text": "Spearphishing Link", "type": "TTP"},
+    {"id": "E9", "text": "Application refresh tokens", "type": "MALWARE"},
+    {"id": "E10", "text": "Azure VM", "type": "TARGET"},
+    {"id": "E11", "text": "Continuous-development / continuous-integration (CI/CD) pipelines", "type": "TARGET"},
+    {"id": "E12", "text": "Managed Identity", "type": "VULNERABILITY"},
+    {"id": "E13", "text": "OAuth access token", "type": "MALWARE"},
+    {"id": "E14", "text": "Microsoft Identity Platform", "type": "TOOL"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E13"},
+    {"source_id": "E3", "relation": "DELIVERS", "target_id": "E13"},
+    {"source_id": "E7", "relation": "DELIVERS", "target_id": "E13"},
+    {"source_id": "E8", "relation": "DELIVERS", "target_id": "E13"},
+    {"source_id": "E13", "relation": "EXPLOITS", "target_id": "E12"},
+    {"source_id": "E13", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E13", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E13", "relation": "TARGETS", "target_id": "E6"},
+    {"source_id": "E5", "relation": "DELIVERS", "target_id": "E9"},
+    {"source_id": "E9", "relation": "DELIVERS", "target_id": "E13"},
+    {"source_id": "E14", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E14", "relation": "USES", "target_id": "E3"}
+  ]
+}

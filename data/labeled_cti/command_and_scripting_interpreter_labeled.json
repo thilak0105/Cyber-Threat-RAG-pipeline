@@ -1,0 +1,28 @@
+{
+  "text_id": "command_and_scripting_interpreter.txt",
+  "entities": [
+    {"id": "E1", "text": "command and script interpreters", "type": "TOOL"},
+    {"id": "E2", "text": "Unix Shell", "type": "TOOL"},
+    {"id": "E3", "text": "Windows Command Shell", "type": "TOOL"},
+    {"id": "E4", "text": "PowerShell", "type": "TOOL"},
+    {"id": "E5", "text": "Python", "type": "TOOL"},
+    {"id": "E6", "text": "JavaScript", "type": "TOOL"},
+    {"id": "E7", "text": "Visual Basic", "type": "TOOL"},
+    {"id": "E8", "text": "Initial Access payloads", "type": "MALWARE"},
+    {"id": "E9", "text": "arbitrary commands", "type": "TTP"},
+    {"id": "E10", "text": "Remote Execution", "type": "TTP"},
+    {"id": "E11", "text": "Adversaries", "type": "THREAT_ACTOR"}
+  ],
+  "relations": [
+    {"source_id": "E11", "relation": "USES", "target_id": "E1"},
+    {"source_id": "E11", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E11", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E11", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E11", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E11", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E11", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "DELIVERS", "target_id": "E8"},
+    {"source_id": "E8", "relation": "DELIVERS", "target_id": "E9"},
+    {"source_id": "E11", "relation": "USES", "target_id": "E10"}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "text_id": "windows_management_instrumentation.txt",
+  "entities": [
+    {"id": "E1", "text": "Windows Management Instrumentation", "type": "TOOL"},
+    {"id": "E2", "text": "WMI", "type": "TOOL"},
+    {"id": "E3", "text": "wmic.exe", "type": "TOOL"},
+    {"id": "E4", "text": "PowerShell", "type": "TOOL"},
+    {"id": "E5", "text": "wbemtool.exe", "type": "TOOL"},
+    {"id": "E6", "text": "COM APIs", "type": "TOOL"},
+    {"id": "E7", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E8", "text": "Discovery", "type": "TTP"},
+    {"id": "E9", "text": "Execution", "type": "TTP"},
+    {"id": "E10", "text": "Inhibit System Recovery", "type": "TTP"},
+    {"id": "E11", "text": "Windows 11", "type": "TARGET"},
+    {"id": "E12", "text": "Windows systems", "type": "TARGET"},
+    {"id": "E13", "text": "Remote Services", "type": "TARGET"},
+    {"id": "E14", "text": "Distributed Component Object Model", "type": "TARGET"},
+    {"id": "E15", "text": "Windows Remote Management", "type": "TARGET"},
+    {"id": "E16", "text": "port 135", "type": "VULNERABILITY"},
+    {"id": "E17", "text": "port 5985", "type": "VULNERABILITY"},
+    {"id": "E18", "text": "port 5986", "type": "VULNERABILITY"}
+  ],
+  "relations": [
+    {"source_id": "E7", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E7", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E7", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E7", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E7", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E12"},
+    {"source_id": "E3", "relation": "DELIVERS", "target_id": "E10"},
+    {"source_id": "E4", "relation": "DELIVERS", "target_id": "E10"},
+    {"source_id": "E5", "relation": "DELIVERS", "target_id": "E10"},
+    {"source_id": "E6", "relation": "DELIVERS", "target_id": "E10"},
+    {"source_id": "E2", "relation": "EXPLOITS", "target_id": "E16"},
+    {"source_id": "E2", "relation": "EXPLOITS", "target_id": "E17"},
+    {"source_id": "E2", "relation": "EXPLOITS", "target_id": "E18"},
+    {"source_id": "E11", "relation": "TARGETS", "target_id": "E12"},
+    {"source_id": "E12", "relation": "TARGETS", "target_id": "E13"},
+    {"source_id": "E13", "relation": "TARGETS", "target_id": "E14"},
+    {"source_id": "E14", "relation": "TARGETS", "target_id": "E15"}
+  ]
+}

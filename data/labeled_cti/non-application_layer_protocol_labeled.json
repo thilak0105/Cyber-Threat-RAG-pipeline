@@ -1,0 +1,22 @@
+{
+  "text_id": "non-application_layer_protocol.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "ICMP", "type": "TOOL"},
+    {"id": "E3", "text": "User Datagram Protocol (UDP)", "type": "TOOL"},
+    {"id": "E4", "text": "Socket Secure (SOCKS)", "type": "TOOL"},
+    {"id": "E5", "text": "Serial over LAN (SOL)", "type": "TOOL"},
+    {"id": "E6", "text": "Virtual Machine Communication Interface (VMCI)", "type": "TOOL"},
+    {"id": "E7", "text": "Internet Control Message Protocol (ICMP)", "type": "VULNERABILITY"},
+    {"id": "E8", "text": "VMCI backdoor", "type": "MALWARE"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E7"},
+    {"source_id": "E6", "relation": "DELIVERS", "target_id": "E8"}
+  ]
+}

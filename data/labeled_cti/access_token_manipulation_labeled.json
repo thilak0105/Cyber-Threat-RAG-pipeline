@@ -1,0 +1,38 @@
+{
+  "text_id": "access_token_manipulation.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "access tokens", "type": "TOOL"},
+    {"id": "E3", "text": "Windows API functions", "type": "TOOL"},
+    {"id": "E4", "text": "token stealing", "type": "TTP"},
+    {"id": "E5", "text": "token impersonation", "type": "TTP"},
+    {"id": "E6", "text": "Create Process with Token", "type": "TTP"},
+    {"id": "E7", "text": "runas command", "type": "TOOL"},
+    {"id": "E8", "text": "Active Directory fields", "type": "TOOL"},
+    {"id": "E9", "text": "Windows", "type": "TARGET"},
+    {"id": "E10", "text": "SYSTEM level", "type": "TARGET"},
+    {"id": "E11", "text": "administrator level", "type": "TARGET"},
+    {"id": "E12", "text": "remote system", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E4", "relation": "DELIVERS", "target_id": "E5"},
+    {"source_id": "E4", "relation": "DELIVERS", "target_id": "E6"},
+    {"source_id": "E3", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E2", "relation": "EXPLOITS", "target_id": "E9"},
+    {"source_id": "E5", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E7", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E8", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E5"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E6"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E7"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E8"}
+  ]
+}

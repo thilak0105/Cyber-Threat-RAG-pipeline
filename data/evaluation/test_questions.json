@@ -1,0 +1,165 @@
+[
+  {
+    "id": 1,
+    "category": "entity-centric",
+    "question": "What tools are used in phishing campaigns?",
+    "expected_entities": [
+      "Phishing",
+      "Adversaries"
+    ],
+    "expected_relations": [
+      "USES"
+    ],
+    "reference_answer": "Phishing campaigns are used by adversaries and involve malicious links or attachments to compromise targets.",
+    "expected_sources": [
+      "phishing.txt"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "category": "entity-centric",
+    "question": "What does APT29 use in its campaign?",
+    "expected_entities": [
+      "APT29"
+    ],
+    "expected_relations": [
+      "USES"
+    ],
+    "reference_answer": "APT29 campaigns use multiple tools and techniques for credential access, command execution, and lateral movement.",
+    "expected_sources": [
+      "apt29_campaign.txt"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "category": "conceptual",
+    "question": "How does command and scripting interpreter help attackers?",
+    "expected_entities": [
+      "Command and Scripting Interpreter"
+    ],
+    "expected_relations": [
+      "USES"
+    ],
+    "reference_answer": "Command and scripting interpreters allow adversaries to execute commands and scripts to control systems and automate malicious actions.",
+    "expected_sources": [
+      "command_and_scripting_interpreter.txt"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "category": "conceptual",
+    "question": "What is ingress tool transfer used for?",
+    "expected_entities": [
+      "Ingress Tool Transfer"
+    ],
+    "expected_relations": [
+      "USES"
+    ],
+    "reference_answer": "Ingress tool transfer is used to transfer tools or payloads from external systems to a compromised environment.",
+    "expected_sources": [
+      "ingress_tool_transfer.txt"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": 5,
+    "category": "relational",
+    "question": "What vulnerabilities are exploited through public-facing applications?",
+    "expected_entities": [
+      "Exploit Public-Facing Application"
+    ],
+    "expected_relations": [
+      "EXPLOITS"
+    ],
+    "reference_answer": "Attackers exploit vulnerabilities in internet-facing applications to gain initial access.",
+    "expected_sources": [
+      "exploit_public-facing_application.txt"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": 6,
+    "category": "relational",
+    "question": "How is process injection related to defense evasion?",
+    "expected_entities": [
+      "Process Injection"
+    ],
+    "expected_relations": [
+      "USES"
+    ],
+    "reference_answer": "Process injection is used by adversaries to run malicious code inside legitimate processes and evade detection.",
+    "expected_sources": [
+      "process_injection.txt"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": 7,
+    "category": "fact-checking",
+    "question": "Do adversaries use obfuscated files or information to hide activity?",
+    "expected_entities": [
+      "Obfuscated Files or Information"
+    ],
+    "expected_relations": [
+      "USES"
+    ],
+    "reference_answer": "Yes. Adversaries use obfuscation to conceal payloads, scripts, and malicious behavior from detection tools.",
+    "expected_sources": [
+      "obfuscated_files_or_information.txt"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": 8,
+    "category": "fact-checking",
+    "question": "Is network service discovery used to identify reachable services?",
+    "expected_entities": [
+      "Network Service Discovery"
+    ],
+    "expected_relations": [
+      "USES"
+    ],
+    "reference_answer": "Yes. Network service discovery is used to enumerate active services and ports on remote systems.",
+    "expected_sources": [
+      "network_service_discovery.txt"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": 9,
+    "category": "entity-centric",
+    "question": "What is Lazarus associated with in attack activity?",
+    "expected_entities": [
+      "Lazarus"
+    ],
+    "expected_relations": [
+      "ATTRIBUTED_TO",
+      "USES"
+    ],
+    "reference_answer": "Lazarus is associated with multiple attack techniques and malware operations, including credential theft and persistence activities.",
+    "expected_sources": [
+      "lazarus_attack.txt"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": 10,
+    "category": "conceptual",
+    "question": "Why is valid accounts technique important in cyber attacks?",
+    "expected_entities": [
+      "Valid Accounts"
+    ],
+    "expected_relations": [
+      "USES",
+      "TARGETS"
+    ],
+    "reference_answer": "Valid accounts allow adversaries to blend into normal activity, bypass controls, and access systems with legitimate credentials.",
+    "expected_sources": [
+      "valid_accounts.txt"
+    ],
+    "difficulty": "medium"
+  }
+]

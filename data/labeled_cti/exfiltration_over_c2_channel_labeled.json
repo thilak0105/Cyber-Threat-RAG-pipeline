@@ -1,0 +1,14 @@
+{
+  "text_id": "exfiltration_over_c2_channel.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "Exfiltration Over C2 Channel", "type": "TTP"},
+    {"id": "E3", "text": "command and control channel", "type": "TARGET"},
+    {"id": "E4", "text": "encoded", "type": "MALWARE"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E3"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E4"}
+  ]
+}

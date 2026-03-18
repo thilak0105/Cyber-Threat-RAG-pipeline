@@ -1,0 +1,16 @@
+{
+  "text_id": "domain_or_tenant_policy_modification.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "Group Policy Objects (GPOs)", "type": "VULNERABILITY"},
+    {"id": "E3", "text": "Microsoft Active Directory (AD)", "type": "TOOL"},
+    {"id": "E4", "text": "domain or tenant policy modification", "type": "TTP"},
+    {"id": "E5", "text": "domain or identity tenant", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E4", "relation": "TARGETS", "target_id": "E5"},
+    {"source_id": "E4", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E3", "relation": "EXPLOITS", "target_id": "E2"}
+  ]
+}

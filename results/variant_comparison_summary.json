@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "entity_recall": 0.85,
+    "lexical_similarity": 0.1522410942561065,
+    "latency": 3.448024272918701,
+    "answer_length": 169.9,
+    "hedging_rate": 0.1,
+    "corrections": 0,
+    "total_questions": 10
+  },
+  "vector_only": {
+    "entity_recall": 0.7,
+    "lexical_similarity": 0.19605961905208746,
+    "latency": 8.055066084861755,
+    "answer_length": 228.2,
+    "hedging_rate": 0.5,
+    "corrections": 0,
+    "total_questions": 10
+  },
+  "graph_only": {
+    "entity_recall": 0.65,
+    "lexical_similarity": 0.10264512618187753,
+    "latency": 0.26039202213287355,
+    "answer_length": 151.0,
+    "hedging_rate": 0.0,
+    "corrections": 0,
+    "total_questions": 10
+  },
+  "hybrid_parallel": {
+    "entity_recall": 0.9,
+    "lexical_similarity": 0.1310733862608792,
+    "latency": 4.335175204277038,
+    "answer_length": 724.7,
+    "hedging_rate": 0.5,
+    "corrections": 0,
+    "total_questions": 10
+  },
+  "agentic": {
+    "entity_recall": 0.9,
+    "lexical_similarity": 0.1383719555970805,
+    "latency": 11.880892181396485,
+    "answer_length": 692.5,
+    "hedging_rate": 0.3,
+    "corrections": 0,
+    "total_questions": 10
+  },
+  "agentic_validated": {
+    "entity_recall": 0.85,
+    "lexical_similarity": 0.1296219555970805,
+    "latency": 16.707031583786012,
+    "answer_length": 690.8,
+    "hedging_rate": 0.4,
+    "corrections": 0,
+    "total_questions": 10
+  }
+}

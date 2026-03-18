@@ -1,0 +1,21 @@
+{
+  "text_id": "scheduled_taskjob.txt",
+  "entities": [
+    {"id": "E1", "text": "task scheduling", "type": "TOOL"},
+    {"id": "E2", "text": "malicious code", "type": "MALWARE"},
+    {"id": "E3", "text": "RPC", "type": "TOOL"},
+    {"id": "E4", "text": "file and printer sharing", "type": "TOOL"},
+    {"id": "E5", "text": "Windows environments", "type": "TARGET"},
+    {"id": "E6", "text": "task scheduling", "type": "TTP"},
+    {"id": "E7", "text": "system startup", "type": "TTP"},
+    {"id": "E8", "text": "admin or otherwise privileged group", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E5"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E8"},
+    {"source_id": "E7", "relation": "TARGETS", "target_id": "E5"}
+  ]
+}

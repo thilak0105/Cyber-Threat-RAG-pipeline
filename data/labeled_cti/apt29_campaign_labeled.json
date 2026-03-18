@@ -1,0 +1,39 @@
+{
+  "text_id": "apt29_campaign.txt",
+  "entities": [
+    {"id": "E1", "text": "APT29", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "Cozy Bear", "type": "THREAT_ACTOR"},
+    {"id": "E3", "text": "spear-phishing campaigns", "type": "TTP"},
+    {"id": "E4", "text": "phishing emails", "type": "TTP"},
+    {"id": "E5", "text": "PowerShell scripts", "type": "TOOL"},
+    {"id": "E6", "text": "Cobalt Strike beacons", "type": "TOOL"},
+    {"id": "E7", "text": "Mimikatz", "type": "TOOL"},
+    {"id": "E8", "text": "credential dumping", "type": "TTP"},
+    {"id": "E9", "text": "SolarWinds supply chain attack", "type": "TTP"},
+    {"id": "E10", "text": "malicious updates", "type": "MALWARE"},
+    {"id": "E11", "text": "government agencies", "type": "TARGET"},
+    {"id": "E12", "text": "research institutions", "type": "TARGET"},
+    {"id": "E13", "text": "government organizations", "type": "TARGET"},
+    {"id": "E14", "text": "diplomatic entities", "type": "TARGET"},
+    {"id": "E15", "text": "technology companies", "type": "TARGET"},
+    {"id": "E16", "text": "enterprise networks", "type": "TARGET"},
+    {"id": "E17", "text": "credential dumping tools", "type": "MALWARE"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "ATTRIBUTED_TO", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E4", "relation": "DELIVERS", "target_id": "E17"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E7", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E12"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E13"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E14"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E15"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E16"},
+    {"source_id": "E1", "relation": "EXPLOITS", "target_id": "E9"},
+    {"source_id": "E9", "relation": "DELIVERS", "target_id": "E10"}
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "text_id": "lazarus_attack.txt",
+  "entities": [
+    {
+      "id": "E1",
+      "text": "Lazarus Group",
+      "type": "THREAT_ACTOR"
+    },
+    {
+      "id": "E2",
+      "text": "WannaCry",
+      "type": "MALWARE"
+    },
+    {
+      "id": "E3",
+      "text": "Ryuk",
+      "type": "MALWARE"
+    },
+    {
+      "id": "E4",
+      "text": "WinRAR",
+      "type": "TOOL"
+    },
+    {
+      "id": "E5",
+      "text": "CVE-2017-0199",
+      "type": "VULNERABILITY"
+    },
+    {
+      "id": "E6",
+      "text": "Spear phishing",
+      "type": "TTP"
+    },
+    {
+      "id": "E7",
+      "text": "ATM",
+      "type": "TARGET"
+    }
+  ],
+  "relations": [
+    {
+      "source_id": "E1",
+      "relation": "ATTRIBUTED_TO",
+      "target_id": "E2"
+    },
+    {
+      "source_id": "E1",
+      "relation": "ATTRIBUTED_TO",
+      "target_id": "E3"
+    },
+    {
+      "source_id": "E1",
+      "relation": "USES",
+      "target_id": "E4"
+    },
+    {
+      "source_id": "E4",
+      "relation": "DELIVERS",
+      "target_id": "E2"
+    },
+    {
+      "source_id": "E4",
+      "relation": "DELIVERS",
+      "target_id": "E3"
+    },
+    {
+      "source_id": "E2",
+      "relation": "EXPLOITS",
+      "target_id": "E5"
+    },
+    {
+      "source_id": "E3",
+      "relation": "EXPLOITS",
+      "target_id": "E5"
+    },
+    {
+      "source_id": "E1",
+      "relation": "USES",
+      "target_id": "E6"
+    },
+    {
+      "source_id": "E6",
+      "relation": "TARGETS",
+      "target_id": "E7"
+    }
+  ]
+}

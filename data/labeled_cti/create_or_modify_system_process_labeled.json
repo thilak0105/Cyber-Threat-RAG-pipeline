@@ -1,0 +1,37 @@
+{
+  "text_id": "create_or_modify_system_process.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "malicious payloads", "type": "MALWARE"},
+    {"id": "E3", "text": "services", "type": "TOOL"},
+    {"id": "E4", "text": "daemons", "type": "TOOL"},
+    {"id": "E5", "text": "agents", "type": "TOOL"},
+    {"id": "E6", "text": "Launch Daemon", "type": "TOOL"},
+    {"id": "E7", "text": "Launch Agent", "type": "TOOL"},
+    {"id": "E8", "text": "escalate privileges", "type": "TTP"},
+    {"id": "E9", "text": "Windows", "type": "TARGET"},
+    {"id": "E10", "text": "Linux", "type": "TARGET"},
+    {"id": "E11", "text": "macOS", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E3", "relation": "DELIVERS", "target_id": "E2"},
+    {"source_id": "E4", "relation": "DELIVERS", "target_id": "E2"},
+    {"source_id": "E5", "relation": "DELIVERS", "target_id": "E2"},
+    {"source_id": "E6", "relation": "DELIVERS", "target_id": "E2"},
+    {"source_id": "E7", "relation": "DELIVERS", "target_id": "E2"},
+    {"source_id": "E3", "relation": "TARGETS", "target_id": "E9"},
+    {"source_id": "E3", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E4", "relation": "TARGETS", "target_id": "E9"},
+    {"source_id": "E4", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E5", "relation": "TARGETS", "target_id": "E9"},
+    {"source_id": "E5", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E7", "relation": "TARGETS", "target_id": "E11"}
+  ]
+}

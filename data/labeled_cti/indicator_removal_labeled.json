@@ -1,0 +1,22 @@
+{
+  "text_id": "indicator_removal.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "artifacts", "type": "TOOL"},
+    {"id": "E3", "text": "strings from downloaded files", "type": "VULNERABILITY"},
+    {"id": "E4", "text": "logs that are generated from user actions", "type": "VULNERABILITY"},
+    {"id": "E5", "text": "command or login history", "type": "VULNERABILITY"},
+    {"id": "E6", "text": "indicator removal", "type": "TTP"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "EXPLOITS", "target_id": "E3"},
+    {"source_id": "E1", "relation": "EXPLOITS", "target_id": "E4"},
+    {"source_id": "E1", "relation": "EXPLOITS", "target_id": "E5"},
+    {"source_id": "E1", "relation": "DELIVERS", "target_id": "E2"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E3"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E4"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E5"},
+    {"source_id": "E1", "relation": "ATTRIBUTED_TO", "target_id": "E1"}
+  ]
+}

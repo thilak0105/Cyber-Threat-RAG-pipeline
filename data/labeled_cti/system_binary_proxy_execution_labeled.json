@@ -1,0 +1,16 @@
+{
+  "text_id": "system_binary_proxy_execution.txt",
+  "entities": [
+    {"id": "E1", "text": "System Binary Proxy Execution", "type": "TTP"},
+    {"id": "E2", "text": "Microsoft-signed files", "type": "TOOL"},
+    {"id": "E3", "text": "split", "type": "TOOL"},
+    {"id": "E4", "text": "Windows systems", "type": "TARGET"},
+    {"id": "E5", "text": "Linux systems", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E4"},
+    {"source_id": "E3", "relation": "TARGETS", "target_id": "E5"}
+  ]
+}

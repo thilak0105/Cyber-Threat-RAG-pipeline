@@ -1,0 +1,24 @@
+{
+  "relations": [
+    {
+      "type": "USES",
+      "description": "Actor or malware uses a tool or technique"
+    },
+    {
+      "type": "EXPLOITS",
+      "description": "Malware or actor exploits a vulnerability"
+    },
+    {
+      "type": "TARGETS",
+      "description": "Attack targets a specific system or organization"
+    },
+    {
+      "type": "DELIVERS",
+      "description": "Malware delivers another payload or component"
+    },
+    {
+      "type": "ATTRIBUTED_TO",
+      "description": "Attack or malware is attributed to an actor"
+    }
+  ]
+}

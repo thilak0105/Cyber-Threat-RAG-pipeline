@@ -1,0 +1,34 @@
+{
+  "text_id": "valid_accounts.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "credentials", "type": "MALWARE"},
+    {"id": "E3", "text": "access controls", "type": "VULNERABILITY"},
+    {"id": "E4", "text": "Initial Access", "type": "TTP"},
+    {"id": "E5", "text": "Persistence", "type": "TTP"},
+    {"id": "E6", "text": "Privilege Escalation", "type": "TTP"},
+    {"id": "E7", "text": "Defense Evasion", "type": "TTP"},
+    {"id": "E8", "text": "VPN", "type": "TARGET"},
+    {"id": "E9", "text": "Outlook Web Access", "type": "TARGET"},
+    {"id": "E10", "text": "network devices", "type": "TARGET"},
+    {"id": "E11", "text": "remote desktop", "type": "TARGET"},
+    {"id": "E12", "text": "inactive accounts", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E4"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E5"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E6"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E7"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E8"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E9"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E12"},
+    {"source_id": "E3", "relation": "EXPLOITS", "target_id": "E2"}
+  ]
+}

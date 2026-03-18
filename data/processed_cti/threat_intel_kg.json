@@ -1,0 +1,1808 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "Command and Scripting Interpreter",
+      "type": "TOOL",
+      "id": "TOOL::Command and Scripting Interpreter"
+    },
+    {
+      "label": "OS Credential Dumping",
+      "type": "TTP",
+      "id": "TTP::OS Credential Dumping"
+    },
+    {
+      "label": "Lateral Movement",
+      "type": "TTP",
+      "id": "TTP::Lateral Movement"
+    },
+    {
+      "label": "victims",
+      "type": "TARGET",
+      "id": "TARGET::victims"
+    },
+    {
+      "label": "Network Device CLI",
+      "type": "TOOL",
+      "id": "TOOL::Network Device CLI"
+    },
+    {
+      "label": "Native API",
+      "type": "TOOL",
+      "id": "TOOL::Native API"
+    },
+    {
+      "label": "Reflective Code Loading",
+      "type": "TTP",
+      "id": "TTP::Reflective Code Loading"
+    },
+    {
+      "label": "Assembly.Load()",
+      "type": "TOOL",
+      "id": "TOOL::Assembly.Load()"
+    },
+    {
+      "label": "PowerShell",
+      "type": "TOOL",
+      "id": "TOOL::PowerShell"
+    },
+    {
+      "label": "Process Injection",
+      "type": "TTP",
+      "id": "TTP::Process Injection"
+    },
+    {
+      "label": "malicious payloads",
+      "type": "MALWARE",
+      "id": "MALWARE::malicious payloads"
+    },
+    {
+      "label": "Vulnerability",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::Vulnerability"
+    },
+    {
+      "label": "access tokens",
+      "type": "TOOL",
+      "id": "TOOL::access tokens"
+    },
+    {
+      "label": "token stealing",
+      "type": "TTP",
+      "id": "TTP::token stealing"
+    },
+    {
+      "label": "token impersonation",
+      "type": "TTP",
+      "id": "TTP::token impersonation"
+    },
+    {
+      "label": "Create Process with Token",
+      "type": "TTP",
+      "id": "TTP::Create Process with Token"
+    },
+    {
+      "label": "runas command",
+      "type": "TOOL",
+      "id": "TOOL::runas command"
+    },
+    {
+      "label": "Active Directory fields",
+      "type": "TOOL",
+      "id": "TOOL::Active Directory fields"
+    },
+    {
+      "label": "Windows",
+      "type": "TARGET",
+      "id": "TARGET::Windows"
+    },
+    {
+      "label": "SYSTEM level",
+      "type": "TARGET",
+      "id": "TARGET::SYSTEM level"
+    },
+    {
+      "label": "administrator level",
+      "type": "TARGET",
+      "id": "TARGET::administrator level"
+    },
+    {
+      "label": "Resource Hijacking",
+      "type": "TTP",
+      "id": "TTP::Resource Hijacking"
+    },
+    {
+      "label": "cloud environments",
+      "type": "TARGET",
+      "id": "TARGET::cloud environments"
+    },
+    {
+      "label": "services",
+      "type": "TOOL",
+      "id": "TOOL::services"
+    },
+    {
+      "label": "daemons",
+      "type": "TOOL",
+      "id": "TOOL::daemons"
+    },
+    {
+      "label": "agents",
+      "type": "TOOL",
+      "id": "TOOL::agents"
+    },
+    {
+      "label": "Launch Daemon",
+      "type": "TOOL",
+      "id": "TOOL::Launch Daemon"
+    },
+    {
+      "label": "Launch Agent",
+      "type": "TOOL",
+      "id": "TOOL::Launch Agent"
+    },
+    {
+      "label": "Linux",
+      "type": "TARGET",
+      "id": "TARGET::Linux"
+    },
+    {
+      "label": "macOS",
+      "type": "TARGET",
+      "id": "TARGET::macOS"
+    },
+    {
+      "label": "Exfiltration Over C2 Channel",
+      "type": "TTP",
+      "id": "TTP::Exfiltration Over C2 Channel"
+    },
+    {
+      "label": "Obfuscated Files or Information",
+      "type": "MALWARE",
+      "id": "MALWARE::Obfuscated Files or Information"
+    },
+    {
+      "label": "certutil",
+      "type": "TOOL",
+      "id": "TOOL::certutil"
+    },
+    {
+      "label": "User Execution",
+      "type": "TTP",
+      "id": "TTP::User Execution"
+    },
+    {
+      "label": "Windows copy /b",
+      "type": "TOOL",
+      "id": "TOOL::Windows copy /b"
+    },
+    {
+      "label": "type command",
+      "type": "TOOL",
+      "id": "TOOL::type command"
+    },
+    {
+      "label": "password protected compressed/encrypted file",
+      "type": "MALWARE",
+      "id": "MALWARE::password protected compressed/encrypted file"
+    },
+    {
+      "label": "operating systems",
+      "type": "TOOL",
+      "id": "TOOL::operating systems"
+    },
+    {
+      "label": "Phishing",
+      "type": "TTP",
+      "id": "TTP::Phishing"
+    },
+    {
+      "label": "Dropbox",
+      "type": "TOOL",
+      "id": "TOOL::Dropbox"
+    },
+    {
+      "label": "OneDrive",
+      "type": "TOOL",
+      "id": "TOOL::OneDrive"
+    },
+    {
+      "label": "ESXi",
+      "type": "TARGET",
+      "id": "TARGET::ESXi"
+    },
+    {
+      "label": "hash value",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::hash value"
+    },
+    {
+      "label": "Phishing lures",
+      "type": "TTP",
+      "id": "TTP::Phishing lures"
+    },
+    {
+      "label": "file or directory permissions/attributes",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::file or directory permissions/attributes"
+    },
+    {
+      "label": "malware",
+      "type": "MALWARE",
+      "id": "MALWARE::malware"
+    },
+    {
+      "label": "ransomware",
+      "type": "MALWARE",
+      "id": "MALWARE::ransomware"
+    },
+    {
+      "label": "artifacts",
+      "type": "TOOL",
+      "id": "TOOL::artifacts"
+    },
+    {
+      "label": "adversary",
+      "type": "THREAT_ACTOR",
+      "id": "THREAT_ACTOR::adversary"
+    },
+    {
+      "label": "Systeminfo",
+      "type": "TOOL",
+      "id": "TOOL::Systeminfo"
+    },
+    {
+      "label": "System Information Discovery",
+      "type": "TTP",
+      "id": "TTP::System Information Discovery"
+    },
+    {
+      "label": "Systemsetup configuration tool",
+      "type": "TOOL",
+      "id": "TOOL::Systemsetup configuration tool"
+    },
+    {
+      "label": "esxcli utilities",
+      "type": "TOOL",
+      "id": "TOOL::esxcli utilities"
+    },
+    {
+      "label": "APIs",
+      "type": "TOOL",
+      "id": "TOOL::APIs"
+    },
+    {
+      "label": "software vulnerability",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::software vulnerability"
+    },
+    {
+      "label": "Exploitation for Privilege Escalation",
+      "type": "TTP",
+      "id": "TTP::Exploitation for Privilege Escalation"
+    },
+    {
+      "label": "SMB",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::SMB"
+    },
+    {
+      "label": "RDP",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::RDP"
+    },
+    {
+      "label": "MySQL",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::MySQL"
+    },
+    {
+      "label": "VMware vCenter",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::VMware vCenter"
+    },
+    {
+      "label": "Servers",
+      "type": "TARGET",
+      "id": "TARGET::Servers"
+    },
+    {
+      "label": "virtual machines",
+      "type": "TARGET",
+      "id": "TARGET::virtual machines"
+    },
+    {
+      "label": "Exploit Public-Facing Application",
+      "type": "TTP",
+      "id": "TTP::Exploit Public-Facing Application"
+    },
+    {
+      "label": "SSH",
+      "type": "TOOL",
+      "id": "TOOL::SSH"
+    },
+    {
+      "label": "RDP",
+      "type": "TOOL",
+      "id": "TOOL::RDP"
+    },
+    {
+      "label": "Escape to Host",
+      "type": "TTP",
+      "id": "TTP::Escape to Host"
+    },
+    {
+      "label": "Lazarus Group",
+      "type": "THREAT_ACTOR",
+      "id": "THREAT_ACTOR::Lazarus Group"
+    },
+    {
+      "label": "WannaCry",
+      "type": "MALWARE",
+      "id": "MALWARE::WannaCry"
+    },
+    {
+      "label": "Ryuk",
+      "type": "MALWARE",
+      "id": "MALWARE::Ryuk"
+    },
+    {
+      "label": "WinRAR",
+      "type": "TOOL",
+      "id": "TOOL::WinRAR"
+    },
+    {
+      "label": "CVE-2017-0199",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::CVE-2017-0199"
+    },
+    {
+      "label": "Spear phishing",
+      "type": "TTP",
+      "id": "TTP::Spear phishing"
+    },
+    {
+      "label": "Bonjour application",
+      "type": "TOOL",
+      "id": "TOOL::Bonjour application"
+    },
+    {
+      "label": "Bonjour mDNSResponder daemon",
+      "type": "TOOL",
+      "id": "TOOL::Bonjour mDNSResponder daemon"
+    },
+    {
+      "label": "mDNS query",
+      "type": "TOOL",
+      "id": "TOOL::mDNS query"
+    },
+    {
+      "label": "macOS hosts",
+      "type": "TARGET",
+      "id": "TARGET::macOS hosts"
+    },
+    {
+      "label": "vulnerable services",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::vulnerable services"
+    },
+    {
+      "label": "secret keys",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::secret keys"
+    },
+    {
+      "label": "malware samples/configuration files",
+      "type": "MALWARE",
+      "id": "MALWARE::malware samples/configuration files"
+    },
+    {
+      "label": "software vulnerabilities",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::software vulnerabilities"
+    },
+    {
+      "label": "Web browsers",
+      "type": "TARGET",
+      "id": "TARGET::Web browsers"
+    },
+    {
+      "label": "Spearphishing Link",
+      "type": "TTP",
+      "id": "TTP::Spearphishing Link"
+    },
+    {
+      "label": "VNC",
+      "type": "TOOL",
+      "id": "TOOL::VNC"
+    },
+    {
+      "label": "Tor hidden service",
+      "type": "TOOL",
+      "id": "TOOL::Tor hidden service"
+    },
+    {
+      "label": "ShadowLink",
+      "type": "TOOL",
+      "id": "TOOL::ShadowLink"
+    },
+    {
+      "label": "Valid Accounts",
+      "type": "TARGET",
+      "id": "TARGET::Valid Accounts"
+    },
+    {
+      "label": "arbitrary code",
+      "type": "MALWARE",
+      "id": "MALWARE::arbitrary code"
+    },
+    {
+      "label": "removable media",
+      "type": "TOOL",
+      "id": "TOOL::removable media"
+    },
+    {
+      "label": "PCs",
+      "type": "TARGET",
+      "id": "TARGET::PCs"
+    },
+    {
+      "label": "Valid Accounts",
+      "type": "THREAT_ACTOR",
+      "id": "THREAT_ACTOR::Valid Accounts"
+    },
+    {
+      "label": "Apple Remote Desktop",
+      "type": "TOOL",
+      "id": "TOOL::Apple Remote Desktop"
+    },
+    {
+      "label": "Transparency, Consent, and Control",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::Transparency, Consent, and Control"
+    },
+    {
+      "label": "Remote Code Execution",
+      "type": "TTP",
+      "id": "TTP::Remote Code Execution"
+    },
+    {
+      "label": "Defacement",
+      "type": "TTP",
+      "id": "TTP::Defacement"
+    },
+    {
+      "label": "APT29",
+      "type": "THREAT_ACTOR",
+      "id": "THREAT_ACTOR::APT29"
+    },
+    {
+      "label": "Mimikatz",
+      "type": "TOOL",
+      "id": "TOOL::Mimikatz"
+    },
+    {
+      "label": "SolarWinds supply chain attack",
+      "type": "TTP",
+      "id": "TTP::SolarWinds supply chain attack"
+    },
+    {
+      "label": "insecurely stored credentials",
+      "type": "MALWARE",
+      "id": "MALWARE::insecurely stored credentials"
+    },
+    {
+      "label": "shared modules",
+      "type": "TOOL",
+      "id": "TOOL::shared modules"
+    },
+    {
+      "label": "dlfcn.h",
+      "type": "TOOL",
+      "id": "TOOL::dlfcn.h"
+    },
+    {
+      "label": "dlopen",
+      "type": "TOOL",
+      "id": "TOOL::dlopen"
+    },
+    {
+      "label": "LoadLibrary",
+      "type": "TOOL",
+      "id": "TOOL::LoadLibrary"
+    },
+    {
+      "label": "JavaScript",
+      "type": "TOOL",
+      "id": "TOOL::JavaScript"
+    },
+    {
+      "label": "Initial Access payloads",
+      "type": "MALWARE",
+      "id": "MALWARE::Initial Access payloads"
+    },
+    {
+      "label": "container management socket",
+      "type": "TOOL",
+      "id": "TOOL::container management socket"
+    },
+    {
+      "label": "docker.sock",
+      "type": "TOOL",
+      "id": "TOOL::docker.sock"
+    },
+    {
+      "label": "Container Administration Command",
+      "type": "TTP",
+      "id": "TTP::Container Administration Command"
+    },
+    {
+      "label": "global symbolic links",
+      "type": "VULNERABILITY",
+      "id": "VULNERABILITY::global symbolic links"
+    },
+    {
+      "label": "virtual machine",
+      "type": "TARGET",
+      "id": "TARGET::virtual machine"
+    },
+    {
+      "label": "hypervisor",
+      "type": "TARGET",
+      "id": "TARGET::hypervisor"
+    },
+    {
+      "label": "bind parameter",
+      "type": "TOOL",
+      "id": "TOOL::bind parameter"
+    },
+    {
+      "label": "cron",
+      "type": "TOOL",
+      "id": "TOOL::cron"
+    },
+    {
+      "label": "unshare",
+      "type": "TOOL",
+      "id": "TOOL::unshare"
+    },
+    {
+      "label": "keyctl",
+      "type": "TOOL",
+      "id": "TOOL::keyctl"
+    },
+    {
+      "label": "privileged container",
+      "type": "TOOL",
+      "id": "TOOL::privileged container"
+    },
+    {
+      "label": "social engineering",
+      "type": "TTP",
+      "id": "TTP::social engineering"
+    },
+    {
+      "label": "malicious code",
+      "type": "MALWARE",
+      "id": "MALWARE::malicious code"
+    },
+    {
+      "label": "computer",
+      "type": "TARGET",
+      "id": "TARGET::computer"
+    },
+    {
+      "label": "credentials",
+      "type": "MALWARE",
+      "id": "MALWARE::credentials"
+    },
+    {
+      "label": "Initial Access",
+      "type": "TTP",
+      "id": "TTP::Initial Access"
+    },
+    {
+      "label": "Obfuscated Files or Information",
+      "type": "TTP",
+      "id": "TTP::Obfuscated Files or Information"
+    },
+    {
+      "label": "encoded",
+      "type": "MALWARE",
+      "id": "MALWARE::encoded"
+    },
+    {
+      "label": "password protected compressed/encrypted file",
+      "type": "TOOL",
+      "id": "TOOL::password protected compressed/encrypted file"
+    },
+    {
+      "label": "environment variables",
+      "type": "TOOL",
+      "id": "TOOL::environment variables"
+    },
+    {
+      "label": "aliases",
+      "type": "TOOL",
+      "id": "TOOL::aliases"
+    },
+    {
+      "label": "characters",
+      "type": "TOOL",
+      "id": "TOOL::characters"
+    },
+    {
+      "label": "platform/language specific semantics",
+      "type": "TOOL",
+      "id": "TOOL::platform/language specific semantics"
+    },
+    {
+      "label": "brute force",
+      "type": "TTP",
+      "id": "TTP::brute force"
+    },
+    {
+      "label": "OAuth",
+      "type": "TOOL",
+      "id": "TOOL::OAuth"
+    },
+    {
+      "label": "OAuth 2.0",
+      "type": "TOOL",
+      "id": "TOOL::OAuth 2.0"
+    },
+    {
+      "label": "Application refresh tokens",
+      "type": "MALWARE",
+      "id": "MALWARE::Application refresh tokens"
+    },
+    {
+      "label": "OAuth access token",
+      "type": "MALWARE",
+      "id": "MALWARE::OAuth access token"
+    },
+    {
+      "label": "Microsoft Identity Platform",
+      "type": "TOOL",
+      "id": "TOOL::Microsoft Identity Platform"
+    },
+    {
+      "label": "System Network Configuration Discovery",
+      "type": "TTP",
+      "id": "TTP::System Network Configuration Discovery"
+    },
+    {
+      "label": "task scheduling",
+      "type": "TOOL",
+      "id": "TOOL::task scheduling"
+    },
+    {
+      "label": "Windows environments",
+      "type": "TARGET",
+      "id": "TARGET::Windows environments"
+    },
+    {
+      "label": "task scheduling",
+      "type": "TTP",
+      "id": "TTP::task scheduling"
+    },
+    {
+      "label": "System Binary Proxy Execution",
+      "type": "TTP",
+      "id": "TTP::System Binary Proxy Execution"
+    },
+    {
+      "label": "Microsoft-signed files",
+      "type": "TOOL",
+      "id": "TOOL::Microsoft-signed files"
+    },
+    {
+      "label": "split",
+      "type": "TOOL",
+      "id": "TOOL::split"
+    },
+    {
+      "label": "Windows systems",
+      "type": "TARGET",
+      "id": "TARGET::Windows systems"
+    },
+    {
+      "label": "tech support scams",
+      "type": "TTP",
+      "id": "TTP::tech support scams"
+    },
+    {
+      "label": "vishing",
+      "type": "TTP",
+      "id": "TTP::vishing"
+    },
+    {
+      "label": "account manipulation",
+      "type": "TTP",
+      "id": "TTP::account manipulation"
+    },
+    {
+      "label": "WMI",
+      "type": "TOOL",
+      "id": "TOOL::WMI"
+    },
+    {
+      "label": "Inhibit System Recovery",
+      "type": "TTP",
+      "id": "TTP::Inhibit System Recovery"
+    },
+    {
+      "label": "Remote Services",
+      "type": "TARGET",
+      "id": "TARGET::Remote Services"
+    },
+    {
+      "label": "Distributed Component Object Model",
+      "type": "TARGET",
+      "id": "TARGET::Distributed Component Object Model"
+    },
+    {
+      "label": "Alternate Authentication Material",
+      "type": "TOOL",
+      "id": "TOOL::Alternate Authentication Material"
+    },
+    {
+      "label": "Microsoft Active Directory (AD)",
+      "type": "TOOL",
+      "id": "TOOL::Microsoft Active Directory (AD)"
+    },
+    {
+      "label": "domain or tenant policy modification",
+      "type": "TTP",
+      "id": "TTP::domain or tenant policy modification"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "USES",
+      "source": "TOOL::Command and Scripting Interpreter",
+      "target": "TOOL::environment variables",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::Command and Scripting Interpreter",
+      "target": "TOOL::aliases",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::Command and Scripting Interpreter",
+      "target": "TOOL::characters",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::Command and Scripting Interpreter",
+      "target": "TOOL::platform/language specific semantics",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::OS Credential Dumping",
+      "target": "TTP::Lateral Movement",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::Lateral Movement",
+      "target": "TTP::Remote Code Execution",
+      "key": "USES"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TARGET::victims",
+      "target": "TARGET::computer",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Network Device CLI",
+      "target": "TTP::System Information Discovery",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::Native API",
+      "target": "TOOL::dlfcn.h",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::Reflective Code Loading",
+      "target": "TOOL::Assembly.Load()",
+      "key": "USES"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "TTP::Reflective Code Loading",
+      "target": "VULNERABILITY::Vulnerability",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Assembly.Load()",
+      "target": "MALWARE::malicious payloads",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::PowerShell",
+      "target": "TOOL::Assembly.Load()",
+      "key": "USES"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::PowerShell",
+      "target": "VULNERABILITY::hash value",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::PowerShell",
+      "target": "TTP::Inhibit System Recovery",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::PowerShell",
+      "target": "TARGET::Valid Accounts",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Process Injection",
+      "target": "MALWARE::arbitrary code",
+      "key": 0
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "TOOL::access tokens",
+      "target": "TARGET::Windows",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::access tokens",
+      "target": "TTP::token impersonation",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::access tokens",
+      "target": "TTP::Create Process with Token",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::access tokens",
+      "target": "TOOL::runas command",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::access tokens",
+      "target": "TOOL::Active Directory fields",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::token stealing",
+      "target": "TTP::token impersonation",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::token stealing",
+      "target": "TTP::Create Process with Token",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::token impersonation",
+      "target": "TARGET::SYSTEM level",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Create Process with Token",
+      "target": "TARGET::SYSTEM level",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::runas command",
+      "target": "TARGET::administrator level",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::Active Directory fields",
+      "target": "TARGET::administrator level",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::services",
+      "target": "MALWARE::malicious payloads",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::services",
+      "target": "TARGET::Windows",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::services",
+      "target": "TARGET::Linux",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::daemons",
+      "target": "MALWARE::malicious payloads",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::daemons",
+      "target": "TARGET::Windows",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::daemons",
+      "target": "TARGET::Linux",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::agents",
+      "target": "MALWARE::malicious payloads",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::agents",
+      "target": "TARGET::Windows",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::agents",
+      "target": "TARGET::Linux",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Launch Daemon",
+      "target": "MALWARE::malicious payloads",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::Launch Daemon",
+      "target": "TARGET::macOS",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Launch Agent",
+      "target": "MALWARE::malicious payloads",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::Launch Agent",
+      "target": "TARGET::macOS",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "VULNERABLE_TO",
+      "source": "TARGET::macOS",
+      "target": "VULNERABILITY::Transparency, Consent, and Control",
+      "key": "VULNERABLE_TO"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Exfiltration Over C2 Channel",
+      "target": "MALWARE::encoded",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "MALWARE::Obfuscated Files or Information",
+      "target": "TOOL::certutil",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "MALWARE::Obfuscated Files or Information",
+      "target": "TOOL::Windows copy /b",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "MALWARE::Obfuscated Files or Information",
+      "target": "TOOL::type command",
+      "key": "USES"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "MALWARE::Obfuscated Files or Information",
+      "target": "MALWARE::password protected compressed/encrypted file",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::certutil",
+      "target": "MALWARE::Obfuscated Files or Information",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::certutil",
+      "target": "VULNERABILITY::hash value",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::User Execution",
+      "target": "MALWARE::malware",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::User Execution",
+      "target": "TTP::Phishing",
+      "key": "USES"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Windows copy /b",
+      "target": "MALWARE::Obfuscated Files or Information",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::type command",
+      "target": "MALWARE::Obfuscated Files or Information",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "MALWARE::password protected compressed/encrypted file",
+      "target": "MALWARE::Obfuscated Files or Information",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::Phishing",
+      "target": "MALWARE::malicious code",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::Phishing",
+      "target": "TTP::social engineering",
+      "key": 0
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Phishing",
+      "target": "TARGET::victims",
+      "key": 0
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Dropbox",
+      "target": "VULNERABILITY::hash value",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::OneDrive",
+      "target": "VULNERABILITY::hash value",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::Phishing lures",
+      "target": "TOOL::Dropbox",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::Phishing lures",
+      "target": "TOOL::OneDrive",
+      "key": "USES"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "MALWARE::malware",
+      "target": "MALWARE::ransomware",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "MALWARE::malware",
+      "target": "MALWARE::malicious code",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "MALWARE::ransomware",
+      "target": "TARGET::virtual machines",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "MALWARE::ransomware",
+      "target": "TARGET::cloud environments",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "MALWARE::ransomware",
+      "target": "VULNERABILITY::Vulnerability",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::adversary",
+      "target": "TOOL::Systeminfo",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::adversary",
+      "target": "TOOL::Systemsetup configuration tool",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::adversary",
+      "target": "TOOL::Network Device CLI",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::adversary",
+      "target": "TOOL::esxcli utilities",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::adversary",
+      "target": "TOOL::APIs",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::adversary",
+      "target": "TTP::User Execution",
+      "key": 0
+    },
+    {
+      "relation": "ATTRIBUTED_TO",
+      "source": "THREAT_ACTOR::adversary",
+      "target": "TTP::tech support scams",
+      "key": 0
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Systeminfo",
+      "target": "TTP::System Information Discovery",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Systemsetup configuration tool",
+      "target": "TTP::System Information Discovery",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::esxcli utilities",
+      "target": "TTP::System Information Discovery",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::APIs",
+      "target": "TTP::System Information Discovery",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::software vulnerability",
+      "target": "VULNERABILITY::SMB",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::software vulnerability",
+      "target": "VULNERABILITY::RDP",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::software vulnerability",
+      "target": "VULNERABILITY::MySQL",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::software vulnerability",
+      "target": "VULNERABILITY::VMware vCenter",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Exploitation for Privilege Escalation",
+      "target": "VULNERABILITY::global symbolic links",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Exploitation for Privilege Escalation",
+      "target": "TARGET::ESXi",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Exploitation for Privilege Escalation",
+      "target": "TARGET::virtual machine",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Exploitation for Privilege Escalation",
+      "target": "TARGET::hypervisor",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Exploitation for Privilege Escalation",
+      "target": "TTP::Lateral Movement",
+      "key": 0
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::SMB",
+      "target": "TARGET::Servers",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::VMware vCenter",
+      "target": "TARGET::virtual machines",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Exploit Public-Facing Application",
+      "target": "TTP::Escape to Host",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "ATTRIBUTED_TO",
+      "source": "THREAT_ACTOR::Lazarus Group",
+      "target": "MALWARE::WannaCry",
+      "key": "ATTRIBUTED_TO"
+    },
+    {
+      "relation": "ATTRIBUTED_TO",
+      "source": "THREAT_ACTOR::Lazarus Group",
+      "target": "MALWARE::Ryuk",
+      "key": "ATTRIBUTED_TO"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::Lazarus Group",
+      "target": "TOOL::WinRAR",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::Lazarus Group",
+      "target": "TTP::Spear phishing",
+      "key": "USES"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "MALWARE::WannaCry",
+      "target": "VULNERABILITY::CVE-2017-0199",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "MALWARE::Ryuk",
+      "target": "VULNERABILITY::CVE-2017-0199",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::WinRAR",
+      "target": "MALWARE::WannaCry",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::WinRAR",
+      "target": "MALWARE::Ryuk",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::Bonjour application",
+      "target": "TARGET::macOS hosts",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Bonjour application",
+      "target": "VULNERABILITY::vulnerable services",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::Bonjour mDNSResponder daemon",
+      "target": "TARGET::macOS hosts",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Bonjour mDNSResponder daemon",
+      "target": "VULNERABILITY::vulnerable services",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::mDNS query",
+      "target": "TARGET::macOS hosts",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::mDNS query",
+      "target": "VULNERABILITY::vulnerable services",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "MALWARE::malware samples/configuration files",
+      "target": "VULNERABILITY::secret keys",
+      "key": "USES"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Spearphishing Link",
+      "target": "TARGET::Web browsers",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Spearphishing Link",
+      "target": "MALWARE::OAuth access token",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::ShadowLink",
+      "target": "TOOL::Tor hidden service",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::ShadowLink",
+      "target": "TOOL::Tor hidden service",
+      "key": "USES"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::ShadowLink",
+      "target": "TOOL::RDP",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::ShadowLink",
+      "target": "TOOL::RDP",
+      "key": "USES"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::removable media",
+      "target": "TARGET::PCs",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::Valid Accounts",
+      "target": "TOOL::SSH",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::Valid Accounts",
+      "target": "TOOL::VNC",
+      "key": "USES"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "THREAT_ACTOR::Valid Accounts",
+      "target": "TARGET::macOS",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "THREAT_ACTOR::Valid Accounts",
+      "target": "TARGET::Servers",
+      "key": 0
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Apple Remote Desktop",
+      "target": "TOOL::VNC",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::Apple Remote Desktop",
+      "target": "TOOL::VNC",
+      "key": "USES"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::Apple Remote Desktop",
+      "target": "TOOL::SSH",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::Apple Remote Desktop",
+      "target": "TOOL::SSH",
+      "key": "USES"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::Transparency, Consent, and Control",
+      "target": "TARGET::macOS",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::Remote Code Execution",
+      "target": "VULNERABILITY::Transparency, Consent, and Control",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "THREAT_ACTOR::APT29",
+      "target": "TOOL::Mimikatz",
+      "key": "USES"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "THREAT_ACTOR::APT29",
+      "target": "TTP::SolarWinds supply chain attack",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::shared modules",
+      "target": "TOOL::Native API",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::dlfcn.h",
+      "target": "TOOL::dlopen",
+      "key": "USES"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::LoadLibrary",
+      "target": "TARGET::Linux",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::LoadLibrary",
+      "target": "TARGET::macOS",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::LoadLibrary",
+      "target": "TARGET::Windows",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::JavaScript",
+      "target": "MALWARE::encoded",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Container Administration Command",
+      "target": "TARGET::ESXi",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Container Administration Command",
+      "target": "TARGET::virtual machine",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::global symbolic links",
+      "target": "TARGET::ESXi",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::global symbolic links",
+      "target": "TARGET::virtual machine",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "VULNERABILITY::global symbolic links",
+      "target": "TARGET::hypervisor",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::bind parameter",
+      "target": "TOOL::container management socket",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::bind parameter",
+      "target": "TOOL::docker.sock",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::cron",
+      "target": "TOOL::container management socket",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::cron",
+      "target": "TOOL::docker.sock",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::unshare",
+      "target": "TOOL::container management socket",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::unshare",
+      "target": "TOOL::docker.sock",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::keyctl",
+      "target": "TOOL::container management socket",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::keyctl",
+      "target": "TOOL::docker.sock",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::privileged container",
+      "target": "TOOL::container management socket",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::privileged container",
+      "target": "TOOL::docker.sock",
+      "key": "USES"
+    },
+    {
+      "relation": "EXPLOITS",
+      "source": "MALWARE::malicious code",
+      "target": "TARGET::computer",
+      "key": "EXPLOITS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "MALWARE::credentials",
+      "target": "TTP::Initial Access",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "MALWARE::encoded",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "TOOL::password protected compressed/encrypted file",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "TOOL::JavaScript",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "TOOL::Command and Scripting Interpreter",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "TOOL::environment variables",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "TOOL::aliases",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "TOOL::characters",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "TOOL::platform/language specific semantics",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "TTP::Initial Access",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::Obfuscated Files or Information",
+      "target": "TTP::User Execution",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::password protected compressed/encrypted file",
+      "target": "MALWARE::encoded",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::brute force",
+      "target": "TARGET::Valid Accounts",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::OAuth",
+      "target": "MALWARE::OAuth access token",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "TOOL::OAuth 2.0",
+      "target": "MALWARE::OAuth access token",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "DELIVERS",
+      "source": "MALWARE::Application refresh tokens",
+      "target": "MALWARE::OAuth access token",
+      "key": "DELIVERS"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::Microsoft Identity Platform",
+      "target": "TOOL::OAuth",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::Microsoft Identity Platform",
+      "target": "TOOL::OAuth 2.0",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TOOL::task scheduling",
+      "target": "MALWARE::malicious code",
+      "key": "USES"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::task scheduling",
+      "target": "TARGET::Windows environments",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::System Binary Proxy Execution",
+      "target": "TOOL::Microsoft-signed files",
+      "key": "USES"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::System Binary Proxy Execution",
+      "target": "TOOL::split",
+      "key": "USES"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::Microsoft-signed files",
+      "target": "TARGET::Windows systems",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TARGET::Windows systems",
+      "target": "TARGET::Remote Services",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::tech support scams",
+      "target": "TTP::vishing",
+      "key": "USES"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TTP::account manipulation",
+      "target": "TARGET::Valid Accounts",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TOOL::WMI",
+      "target": "TARGET::Windows systems",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "TARGETS",
+      "source": "TARGET::Remote Services",
+      "target": "TARGET::Distributed Component Object Model",
+      "key": "TARGETS"
+    },
+    {
+      "relation": "USES",
+      "source": "TTP::domain or tenant policy modification",
+      "target": "TOOL::Microsoft Active Directory (AD)",
+      "key": "USES"
+    }
+  ]
+}

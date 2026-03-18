@@ -1,0 +1,14 @@
+{
+  "text_id": "encrypted_channel.txt",
+  "entities": [
+    {"id": "E1", "text": "encryption algorithm", "type": "TOOL"},
+    {"id": "E2", "text": "reverse engineering", "type": "TTP"},
+    {"id": "E3", "text": "secret keys", "type": "VULNERABILITY"},
+    {"id": "E4", "text": "malware samples/configuration files", "type": "MALWARE"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E4", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E2", "relation": "USES", "target_id": "E3"}
+  ]
+}

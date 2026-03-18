@@ -1,0 +1,16 @@
+{
+  "text_id": "create_account.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "persistent remote access tools", "type": "TOOL"},
+    {"id": "E3", "text": "secondary credentialed access", "type": "TTP"},
+    {"id": "E4", "text": "accounts", "type": "MALWARE"},
+    {"id": "E5", "text": "specific services", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E4", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E4", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E5"}
+  ]
+}

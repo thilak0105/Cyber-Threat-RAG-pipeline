@@ -1,0 +1,11 @@
+beautifulsoup4
+groq
+lxml
+matplotlib
+neo4j
+networkx
+pandas
+plotly
+requests
+scikit-learn
+streamlit

@@ -1,0 +1,7 @@
+APT29, also known as Cozy Bear, is a Russian state-sponsored threat actor group. APT29 has been observed conducting spear-phishing campaigns targeting government agencies and research institutions.
+
+In multiple campaigns, APT29 used phishing emails containing malicious links to compromise victim systems. After initial access, the group deployed PowerShell scripts and Cobalt Strike beacons to establish persistence and command-and-control communication.
+
+APT29 frequently uses credential dumping tools such as Mimikatz to extract account credentials. The group targets government organizations, diplomatic entities, and technology companies.
+
+APT29 has also been linked to the SolarWinds supply chain attack, where malicious updates were distributed to compromise enterprise networks.

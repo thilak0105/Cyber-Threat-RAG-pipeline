@@ -1,0 +1,13 @@
+{
+  "text_id": "boot_or_logon_initialization_scripts.txt",
+  "entities": [
+    {"id": "E1", "text": "Boot or Logon Initialization Scripts", "type": "TTP"},
+    {"id": "E2", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E3", "text": "scripts", "type": "TOOL"},
+    {"id": "E4", "text": "operating system", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E2", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E3", "relation": "TARGETS", "target_id": "E4"}
+  ]
+}

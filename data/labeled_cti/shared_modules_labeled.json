@@ -1,0 +1,37 @@
+{
+  "text_id": "shared_modules.txt",
+  "entities": [
+    {"id": "E1", "text": "malicious payloads", "type": "MALWARE"},
+    {"id": "E2", "text": "shared modules", "type": "TOOL"},
+    {"id": "E3", "text": "Native API", "type": "TOOL"},
+    {"id": "E4", "text": "dlfcn.h", "type": "TOOL"},
+    {"id": "E5", "text": "dlopen", "type": "TOOL"},
+    {"id": "E6", "text": "dlsym", "type": "TOOL"},
+    {"id": "E7", "text": "NTDLL.dll", "type": "TOOL"},
+    {"id": "E8", "text": "LoadLibrary", "type": "TOOL"},
+    {"id": "E9", "text": "Linux", "type": "TARGET"},
+    {"id": "E10", "text": "macOS", "type": "TARGET"},
+    {"id": "E11", "text": "Windows", "type": "TARGET"},
+    {"id": "E12", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E13", "text": "arbitrary payloads", "type": "MALWARE"},
+    {"id": "E14", "text": "C2 network communications", "type": "TTP"},
+    {"id": "E15", "text": "arbitrary local paths", "type": "VULNERABILITY"},
+    {"id": "E16", "text": "arbitrary Universal Naming Convention (UNC) network paths", "type": "VULNERABILITY"}
+  ],
+  "relations": [
+    {"source_id": "E12", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E13"},
+    {"source_id": "E2", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E3", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E4", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E5", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E12", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E7", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E8", "relation": "TARGETS", "target_id": "E9"},
+    {"source_id": "E8", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E8", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E12", "relation": "EXPLOITS", "target_id": "E15"},
+    {"source_id": "E12", "relation": "EXPLOITS", "target_id": "E16"},
+    {"source_id": "E12", "relation": "USES", "target_id": "E14"}
+  ]
+}

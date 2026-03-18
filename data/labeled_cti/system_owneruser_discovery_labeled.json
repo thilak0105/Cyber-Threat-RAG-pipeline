@@ -1,0 +1,29 @@
+{
+  "text_id": "system_owneruser_discovery.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "OS Credential Dumping", "type": "TTP"},
+    {"id": "E3", "text": "whoami", "type": "TOOL"},
+    {"id": "E4", "text": "w", "type": "TOOL"},
+    {"id": "E5", "text": "who", "type": "TOOL"},
+    {"id": "E6", "text": "dscl . list /Users | grep -v '_' ", "type": "TOOL"},
+    {"id": "E7", "text": "%USERNAME%", "type": "TOOL"},
+    {"id": "E8", "text": "$USER", "type": "TOOL"},
+    {"id": "E9", "text": "show users", "type": "TOOL"},
+    {"id": "E10", "text": "show ssh", "type": "TOOL"},
+    {"id": "E11", "text": "System Owner/User Discovery", "type": "TTP"},
+    {"id": "E12", "text": "user and username details", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E9"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E10"},
+    {"source_id": "E11", "relation": "TARGETS", "target_id": "E12"}
+  ]
+}

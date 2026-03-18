@@ -1,0 +1,14 @@
+{
+  "text_id": "account_manipulation.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "account manipulation", "type": "TTP"},
+    {"id": "E3", "text": "Valid Accounts", "type": "TARGET"},
+    {"id": "E4", "text": "password duration policies", "type": "VULNERABILITY"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E2", "relation": "TARGETS", "target_id": "E3"},
+    {"source_id": "E2", "relation": "EXPLOITS", "target_id": "E4"}
+  ]
+}

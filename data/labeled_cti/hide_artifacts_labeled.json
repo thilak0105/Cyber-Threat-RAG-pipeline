@@ -1,0 +1,18 @@
+{
+  "text_id": "hide_artifacts.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "files", "type": "MALWARE"},
+    {"id": "E3", "text": "virtualization technology", "type": "TOOL"},
+    {"id": "E4", "text": "important system files", "type": "VULNERABILITY"},
+    {"id": "E5", "text": "hide artifacts", "type": "TTP"},
+    {"id": "E6", "text": "user work environments", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E5", "relation": "TARGETS", "target_id": "E6"},
+    {"source_id": "E1", "relation": "EXPLOITS", "target_id": "E4"},
+    {"source_id": "E1", "relation": "DELIVERS", "target_id": "E2"}
+  ]
+}

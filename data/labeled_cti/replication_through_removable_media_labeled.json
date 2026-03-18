@@ -1,0 +1,34 @@
+{
+  "text_id": "replication_through_removable_media.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "malware", "type": "MALWARE"},
+    {"id": "E3", "text": "Autorun", "type": "TTP"},
+    {"id": "E4", "text": "removable media", "type": "TOOL"},
+    {"id": "E5", "text": "USB-connected disk drive", "type": "TOOL"},
+    {"id": "E6", "text": "USB charging cables", "type": "TOOL"},
+    {"id": "E7", "text": "Android", "type": "TOOL"},
+    {"id": "E8", "text": "iOS", "type": "TOOL"},
+    {"id": "E9", "text": "USB", "type": "TOOL"},
+    {"id": "E10", "text": "mobile devices", "type": "TARGET"},
+    {"id": "E11", "text": "PCs", "type": "TARGET"},
+    {"id": "E12", "text": "systems", "type": "TARGET"},
+    {"id": "E13", "text": "firmware", "type": "VULNERABILITY"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E2"},
+    {"source_id": "E4", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E4", "relation": "TARGETS", "target_id": "E12"},
+    {"source_id": "E4", "relation": "TARGETS", "target_id": "E10"},
+    {"source_id": "E3", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E4", "relation": "EXPLOITS", "target_id": "E13"},
+    {"source_id": "E5", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E7", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E8", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E9", "relation": "TARGETS", "target_id": "E11"},
+    {"source_id": "E1", "relation": "ATTRIBUTED_TO", "target_id": "E1"}
+  ]
+}

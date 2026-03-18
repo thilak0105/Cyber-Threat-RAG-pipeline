@@ -1,0 +1,12 @@
+{
+  "text_id": "defacement.txt",
+  "entities": [
+    {"id": "E1", "text": "Defacement", "type": "TTP"},
+    {"id": "E2", "text": "enterprise network", "type": "TARGET"},
+    {"id": "E3", "text": "visual content", "type": "TOOL"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E2"}
+  ]
+}

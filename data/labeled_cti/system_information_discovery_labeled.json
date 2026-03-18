@@ -1,0 +1,30 @@
+{
+  "text_id": "system_information_discovery.txt",
+  "entities": [
+    {"id": "E1", "text": "adversary", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "Systeminfo", "type": "TOOL"},
+    {"id": "E3", "text": "System Information Discovery", "type": "TTP"},
+    {"id": "E4", "text": "Systemsetup configuration tool", "type": "TOOL"},
+    {"id": "E5", "text": "Network Device CLI", "type": "TOOL"},
+    {"id": "E6", "text": "esxcli utilities", "type": "TOOL"},
+    {"id": "E7", "text": "AWS", "type": "TARGET"},
+    {"id": "E8", "text": "GCP", "type": "TARGET"},
+    {"id": "E9", "text": "Azure", "type": "TARGET"},
+    {"id": "E10", "text": "APIs", "type": "TOOL"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E10"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E3", "relation": "TARGETS", "target_id": "E7"},
+    {"source_id": "E3", "relation": "TARGETS", "target_id": "E8"},
+    {"source_id": "E3", "relation": "TARGETS", "target_id": "E9"},
+    {"source_id": "E4", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E5", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E6", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E10", "relation": "DELIVERS", "target_id": "E3"}
+  ]
+}

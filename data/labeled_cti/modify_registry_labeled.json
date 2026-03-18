@@ -1,0 +1,28 @@
+{
+  "text_id": "modify_registry.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "Reg", "type": "TOOL"},
+    {"id": "E3", "text": "Obfuscated Files or Information", "type": "MALWARE"},
+    {"id": "E4", "text": "Registry", "type": "TARGET"},
+    {"id": "E5", "text": "Impair Defenses", "type": "TTP"},
+    {"id": "E6", "text": "Valid Accounts", "type": "TOOL"},
+    {"id": "E7", "text": "SMB/Windows Admin Shares", "type": "TOOL"},
+    {"id": "E8", "text": "RPC", "type": "TOOL"},
+    {"id": "E9", "text": "Win32 API", "type": "TOOL"},
+    {"id": "E10", "text": "Remote Registry service", "type": "TOOL"},
+    {"id": "E11", "text": "Obfuscated Files or Information", "type": "MALWARE"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E7"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E8"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E9"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E10"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E4"},
+    {"source_id": "E1", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E1", "relation": "DELIVERS", "target_id": "E11"},
+    {"source_id": "E5", "relation": "TARGETS", "target_id": "E4"}
+  ]
+}

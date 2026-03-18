@@ -1,0 +1,20 @@
+{
+  "text_id": "supply_chain_compromise.txt",
+  "entities": [
+    {"id": "E1", "text": "Adversaries", "type": "THREAT_ACTOR"},
+    {"id": "E2", "text": "malicious additions", "type": "MALWARE"},
+    {"id": "E3", "text": "legitimate software", "type": "TOOL"},
+    {"id": "E4", "text": "software distribution or update channels", "type": "TARGET"},
+    {"id": "E5", "text": "open-source projects", "type": "TOOL"},
+    {"id": "E6", "text": "second-order supply chain compromises", "type": "TTP"},
+    {"id": "E7", "text": "victims", "type": "TARGET"}
+  ],
+  "relations": [
+    {"source_id": "E1", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E2", "relation": "DELIVERS", "target_id": "E3"},
+    {"source_id": "E1", "relation": "TARGETS", "target_id": "E4"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E5"},
+    {"source_id": "E1", "relation": "USES", "target_id": "E6"},
+    {"source_id": "E6", "relation": "TARGETS", "target_id": "E7"}
+  ]
+}

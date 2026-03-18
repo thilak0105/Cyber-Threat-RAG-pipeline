@@ -1,0 +1,16 @@
+{
+  "text_id": "application_layer_protocol.txt",
+  "entities": [
+    {"id": "E1", "text": "OSI application layer protocols", "type": "TOOL"},
+    {"id": "E2", "text": "SMB", "type": "TOOL"},
+    {"id": "E3", "text": "SSH", "type": "TOOL"},
+    {"id": "E4", "text": "RDP", "type": "TOOL"},
+    {"id": "E5", "text": "Adversaries", "type": "THREAT_ACTOR"}
+  ],
+  "relations": [
+    {"source_id": "E5", "relation": "USES", "target_id": "E1"},
+    {"source_id": "E5", "relation": "USES", "target_id": "E2"},
+    {"source_id": "E5", "relation": "USES", "target_id": "E3"},
+    {"source_id": "E5", "relation": "USES", "target_id": "E4"}
+  ]
+}
