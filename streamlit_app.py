@@ -3,7 +3,7 @@ import os
 import sys
 import time
 from pathlib import Path
-from typing import Any, Dict, List, Tuple
+from typing import Any, Callable, Dict, List, Optional, Tuple
 
 import pandas as pd
 import plotly.express as px
@@ -12,6 +12,7 @@ import streamlit as st
 sys.path.append("src")
 from agentic_rag import AgenticRAG
 from neo4j_retriever import Neo4jRetriever
+from vector_retriever import VectorRetriever
 from variants.baseline_rag import BaselineRAG
 from variants.graph_only_rag import GraphOnlyRAG
 from variants.hybrid_parallel_rag import HybridParallelRAG
@@ -267,11 +268,13 @@ def build_sidebar() -> Tuple[str, int, bool, int]:
             "hybrid_parallel",
         ],
         index=0,
+        key="sidebar_mode",
     )
 
-    top_k = st.sidebar.slider("Display top context snippets", 1, 10, 5)
+    top_k = st.sidebar.slider("Evidence snippets to show", 1, 10, 5)
     show_chars = st.sidebar.slider("Context preview characters", 400, 6000, 2400, 200)
     show_charts = st.sidebar.checkbox("Enable comparison charts", value=True)
+    st.sidebar.caption("Evidence snippets control UI evidence depth; core model logic remains unchanged.")
 
     st.sidebar.markdown("---")
     st.sidebar.subheader("Demo prompts")
@@ -289,10 +292,20 @@ def build_sidebar() -> Tuple[str, int, bool, int]:
     return mode, top_k, show_charts, show_chars
 
 
-def run_selected_mode(question: str, mode: str, api_key: str) -> Dict[str, Any]:
+def run_selected_mode(
+    question: str,
+    mode: str,
+    api_key: str,
+    status_callback: Optional[Callable[[str], None]] = None,
+) -> Dict[str, Any]:
     start = time.time()
 
+    def step(message: str) -> None:
+        if status_callback:
+            status_callback(message)
+
     if mode == "agentic":
+        step("Step 1/3: Running agentic orchestration")
         rag = AgenticRAG(api_key, enable_validation=False)
         try:
             result = rag.answer(question, verbose=False)
@@ -302,6 +315,7 @@ def run_selected_mode(question: str, mode: str, api_key: str) -> Dict[str, Any]:
         return result
 
     if mode == "agentic_validated":
+        step("Step 1/3: Running agentic pipeline with validator")
         rag = AgenticRAG(api_key, enable_validation=True)
         try:
             result = rag.answer(question, verbose=False)
@@ -317,11 +331,14 @@ def run_selected_mode(question: str, mode: str, api_key: str) -> Dict[str, Any]:
         "hybrid_parallel": HybridParallelRAG,
     }
 
+    step("Step 1/3: Running selected static variant")
     rag_obj = variants[mode]()
     try:
         answer = rag_obj.generate(question)
     finally:
         rag_obj.close()
+
+    step("Step 2/3: Preparing result payload")
 
     return {
         "question": question,
@@ -334,6 +351,30 @@ def run_selected_mode(question: str, mode: str, api_key: str) -> Dict[str, Any]:
         "metadata": {"context_length": 0, "validation_enabled": False, "validation_result": None},
         "runtime_seconds": time.time() - start,
     }
+
+
+def collect_ui_evidence(question: str, top_k: int) -> Dict[str, Any]:
+    """Collect lightweight evidence snippets for UI transparency."""
+    evidence: Dict[str, Any] = {"graph": [], "vector": [], "errors": []}
+
+    try:
+        graph = Neo4jRetriever()
+        try:
+            facts = graph.get_facts_from_question(question)
+            evidence["graph"] = facts[:top_k]
+        finally:
+            graph.close()
+    except Exception as exc:  # pylint: disable=broad-except
+        evidence["errors"].append(f"Graph evidence unavailable: {exc}")
+
+    try:
+        vector = VectorRetriever()
+        docs = vector.search(question, top_k=top_k)
+        evidence["vector"] = docs
+    except Exception as exc:  # pylint: disable=broad-except
+        evidence["errors"].append(f"Vector evidence unavailable: {exc}")
+
+    return evidence
 
 
 def render_header() -> None:
@@ -354,7 +395,7 @@ def render_header() -> None:
     )
 
 
-def render_answer_panel(result: Dict[str, Any], show_chars: int) -> None:
+def render_answer_panel(result: Dict[str, Any], show_chars: int, top_k: int, evidence: Dict[str, Any]) -> None:
     st.markdown("### Generated Answer")
     st.markdown(f"<div class='glass'>{result.get('answer', '')}</div>", unsafe_allow_html=True)
 
@@ -379,6 +420,48 @@ def render_answer_panel(result: Dict[str, Any], show_chars: int) -> None:
         with st.expander("Validation Details", expanded=False):
             st.json(validation)
 
+    st.markdown("### Evidence Snapshot")
+    g_col, v_col = st.columns(2)
+
+    with g_col:
+        st.markdown(f"**Graph facts (top {top_k})**")
+        graph_facts = evidence.get("graph", [])
+        if graph_facts:
+            graph_rows = [
+                {
+                    "entity": item.get("entity", ""),
+                    "relation": item.get("relation", ""),
+                    "related_entity": item.get("related_entity", ""),
+                }
+                for item in graph_facts
+            ]
+            st.dataframe(pd.DataFrame(graph_rows), use_container_width=True, height=220)
+        else:
+            st.info("No graph facts found for this question.")
+
+    with v_col:
+        st.markdown(f"**Vector snippets (top {top_k})**")
+        vector_docs = evidence.get("vector", [])
+        if vector_docs:
+            vector_rows = [
+                {
+                    "source_file": item.get("source_file", "unknown"),
+                    "score": round(float(item.get("score", 0.0)), 3),
+                    "preview": (item.get("content", "")[:120] + "...")
+                    if len(item.get("content", "")) > 120
+                    else item.get("content", ""),
+                }
+                for item in vector_docs
+            ]
+            st.dataframe(pd.DataFrame(vector_rows), use_container_width=True, height=220)
+        else:
+            st.info("No vector snippets found for this question.")
+
+    if evidence.get("errors"):
+        with st.expander("Evidence collection notes", expanded=False):
+            for err in evidence["errors"]:
+                st.warning(err)
+
 
 def render_benchmark_tab(show_charts: bool) -> None:
     st.subheader("Variant Benchmark Dashboard")
@@ -387,6 +470,8 @@ def render_benchmark_tab(show_charts: bool) -> None:
 
     if summary_df.empty:
         st.warning("No comparison summary found. Run evaluation first.")
+        st.markdown("Run from project root:")
+        st.code("cd src\npython run_agentic_evaluation.py", language="bash")
         return
 
     st.dataframe(summary_df, use_container_width=True)
@@ -404,10 +489,20 @@ def render_benchmark_tab(show_charts: bool) -> None:
             x="variant",
             y=metric,
             color="variant",
-            template="plotly_dark",
+            template="plotly_white",
             title=f"Variant comparison: {metric}",
+            color_discrete_sequence=["#116466", "#f4a261", "#2a9d8f", "#e76f51", "#264653", "#e9c46a"],
         )
-        fig.update_layout(showlegend=False, height=420)
+        fig.update_layout(
+            showlegend=False,
+            height=420,
+            paper_bgcolor="rgba(0,0,0,0)",
+            plot_bgcolor="rgba(255,255,255,0.92)",
+            font=dict(color="#f2efe9"),
+            title_font=dict(color="#f2efe9"),
+            xaxis=dict(title_font=dict(color="#f2efe9"), tickfont=dict(color="#f2efe9")),
+            yaxis=dict(title_font=dict(color="#f2efe9"), tickfont=dict(color="#f2efe9")),
+        )
         st.plotly_chart(fig, use_container_width=True)
 
     if not detail_df.empty:
@@ -425,6 +520,8 @@ def render_results_explorer_tab() -> None:
 
     if detail_df.empty:
         st.warning("No detailed comparison result file found.")
+        st.markdown("Run from project root:")
+        st.code("cd src\npython run_agentic_evaluation.py", language="bash")
         return
 
     variants = sorted(detail_df["variant"].unique().tolist())
@@ -520,6 +617,8 @@ def main() -> None:
     mode, top_k, show_charts, show_chars = build_sidebar()
     if "history" not in st.session_state:
         st.session_state["history"] = []
+    if "question" not in st.session_state:
+        st.session_state["question"] = ""
 
     tabs = st.tabs(
         [
@@ -532,31 +631,58 @@ def main() -> None:
     )
 
     with tabs[0]:
-        question = st.text_area(
-            "Ask a CTI question",
-            value=st.session_state.get("question", ""),
-            height=110,
-            placeholder="Example: What vulnerabilities are exploited through public-facing applications?",
-        )
+        with st.form("query_form", clear_on_submit=False):
+            question = st.text_area(
+                "Ask a CTI question",
+                value=st.session_state.get("question", ""),
+                height=110,
+                placeholder="Example: What vulnerabilities are exploited through public-facing applications?",
+            )
+            st.caption("Tip: Press Cmd+Enter (or Ctrl+Enter) to submit quickly.")
+            run_clicked = st.form_submit_button("Run analysis", type="primary", use_container_width=True)
 
-        left, right = st.columns([1, 1])
-        run_clicked = left.button("Run analysis", type="primary", use_container_width=True)
-        clear_clicked = right.button("Clear history", use_container_width=True)
-
+        action_left, action_right = st.columns([1, 1])
+        clear_clicked = action_left.button("Clear history", use_container_width=True)
         if clear_clicked:
             st.session_state["history"] = []
             st.success("History cleared.")
+
+        if st.session_state["history"]:
+            replay_options = [
+                f"{idx + 1}. [{item['mode']}] {item['question'][:90]}"
+                for idx, item in enumerate(st.session_state["history"])
+            ]
+            selected_replay = action_right.selectbox("Replay a previous run", replay_options, index=len(replay_options) - 1)
+            if st.button("Load selected run", use_container_width=True):
+                selected_idx = replay_options.index(selected_replay)
+                selected_item = st.session_state["history"][selected_idx]
+                st.session_state["question"] = selected_item["question"]
+                st.session_state["sidebar_mode"] = selected_item["mode"]
+                st.rerun()
+        else:
+            action_right.info("Run at least one query to enable replay.")
 
         if run_clicked:
             if not question.strip():
                 st.warning("Please enter a question.")
             else:
+                st.session_state["question"] = question
                 api_key = os.getenv("GROQ_API_KEY")
                 if not api_key:
                     st.error("GROQ_API_KEY is not set. Export it before running analysis.")
                 else:
+                    progress = st.empty()
+                    progress.info("Step 1/3: Starting execution")
                     with st.spinner(f"Running {mode} mode..."):
-                        result = run_selected_mode(question, mode, api_key)
+                        result = run_selected_mode(
+                            question,
+                            mode,
+                            api_key,
+                            status_callback=lambda msg: progress.info(msg),
+                        )
+                        progress.info("Step 3/3: Collecting UI evidence")
+                        evidence = collect_ui_evidence(question, top_k=top_k)
+                    progress.success("Completed")
 
                     st.session_state["history"].append(
                         {
@@ -567,7 +693,7 @@ def main() -> None:
                         }
                     )
 
-                    render_answer_panel(result, show_chars=show_chars)
+                    render_answer_panel(result, show_chars=show_chars, top_k=top_k, evidence=evidence)
 
                     export_payload = json.dumps(result, indent=2)
                     st.download_button(
@@ -583,7 +709,7 @@ def main() -> None:
         else:
             st.info("No query has been run in this session yet.")
 
-        st.caption(f"Context snippet control set to top {top_k} snippets for display preferences.")
+        st.caption(f"Evidence display is currently set to top {top_k} snippets.")
 
     with tabs[1]:
         render_benchmark_tab(show_charts=show_charts)
